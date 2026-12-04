@@ -110,8 +110,9 @@
     C('No niin! 2', '#1f8fa3'),
     C('Vaikutelmaverbit', '#7a55c7'),
     C('Environment', '#3f9a3a'),
+    C('Conjunctions', '#5a6fb0'),
   ];
-  const VERSION = 30;
+  const VERSION = 31;
   // Since version 17 the daycare categories are one category, Daycare. The word lists below still name
   // the old ones; their words simply end up in Daycare.
   const MERGED_INTO_DAYCARE = ['Daycare: play', 'Daycare: safety', 'Daycare: instructions', 'Daycare: praise',
@@ -3037,8 +3038,39 @@
   ];
   const ALSO_IN_V30 = { 'vihreä': ['No niin! 2'], 'luonnonsuojelu': ['Environment'], 'hiilijalanjälki': ['Environment'], 'ekologinen': ['Environment'], 'kertakäyttöinen': ['Environment'], 'kierrättää': ['Environment'], 'lajitella': ['Environment'], 'säästää': ['Environment'], 'pienentää': ['Environment'], 'vähentää': ['Environment'] };
 
+  // Added in version 31: conjunctions (konjunktiot).
+  const K = ['Conjunctions', 'Small & linking words'];
+  const RIN = 'Coordinating (rinnastuskonjunktio): joins two equal parts (no comma before ja, tai, sekä; a comma before mutta, vaan, sillä, joten). ';
+  const ALI = 'Subordinating (alistuskonjunktio): starts a side clause, with a comma before it. ';
+  const v31 = [
+    ['sekä', 'and, as well as', 'conjunction', RIN + 'A bit more formal than ja. sekä … että = both … and: Puhun sekä suomea että ruotsia.', [['Ostin maitoa sekä leipää.', 'I bought milk as well as bread.']], K],
+    ['joko', 'either (joko … tai)', 'conjunction', RIN + 'joko … tai = either … or: Joko tänään tai huomenna.', [['Joko tulet mukaan tai jäät kotiin.', 'Either you come along or you stay at home.']], K],
+    ['eikä', 'and not, nor', 'conjunction', RIN + 'ja + ei. It changes with the person: enkä, etkä, eikä, emmekä, ettekä, eivätkä. ei … eikä = neither … nor.', [['Hän ei syö lihaa eikä kalaa.', 'They eat neither meat nor fish.']], K],
+    ['ettei', 'that … not', 'conjunction', ALI + 'että + ei. Changes with the person: etten, ettet, ettei, ettemme, ettette, etteivät.', [['Toivon, ettei huomenna sada.', 'I hope it doesn\'t rain tomorrow.']], K],
+    ['jottei', 'so that … not', 'conjunction', ALI + 'jotta + ei: jotten, jottet, jottei… Pue takki, jottei tule kylmä.', [['Pue takki, jottei sinulle tule kylmä.', 'Put a coat on so that you don\'t get cold.']], K],
+    ['koskei', 'because … not', 'conjunction', ALI + 'koska + ei: kosken, kosket, koskei… Spoken often: koska ei.', [['Jäin kotiin, koskei bussi kulkenut.', 'I stayed at home because the bus wasn\'t running.']], K],
+    ['vaikkei', 'although … not, even if … not', 'conjunction', ALI + 'vaikka + ei: vaikken, vaikket, vaikkei…', [['Menin töihin, vaikkei minua huvittanut.', 'I went to work although I didn\'t feel like it.']], K],
+    ['ellei', 'unless, if … not', 'conjunction', ALI + '= jos ei. Changes with the person: ellen, ellet, ellei… (also jollei).', [['Tulen huomenna, ellei sada.', 'I\'ll come tomorrow unless it rains.']], K],
+    ['mikäli', 'if, in case', 'conjunction', ALI + 'A more formal jos, common in letters and instructions.', [['Mikäli olet sairas, jää kotiin.', 'If you\'re ill, stay at home.']], K],
+    ['kunnes', 'until', 'conjunction', ALI + 'Odota, kunnes… = Wait until…', [['Odota tässä, kunnes bussi tulee.', 'Wait here until the bus comes.']], K],
+    ['kunhan', 'as long as, provided that', 'conjunction', ALI + 'Also "just, only" in speech: kunhan kysyin = I was just asking.', [['Voit mennä ulos, kunhan puet takin.', 'You can go out as long as you put on a coat.']], K],
+    ['kuten', 'as, like', 'conjunction', 'Kuten sanoin = As I said. kuten = in the same way as; kuin = than / as (comparison).', [['Kuten sanoin, kokous alkaa yhdeksältä.', 'As I said, the meeting starts at nine.']], K],
+    ['sen jälkeen kun', 'after (doing)', 'conjunction', ALI + 'Opposite: ennen kuin = before. The comma usually comes before sen.', [['Lähdin kotiin, sen jälkeen kun työ oli valmis.', 'I went home after the work was finished.']], K],
+    ['sillä aikaa kun', 'while', 'conjunction', ALI + 'Two things happening at the same time, by different people.', [['Siivoan, sillä aikaa kun sinä laitat ruokaa.', 'I\'ll clean while you cook.']], K],
+    ['samalla kun', 'while, at the same time as', 'conjunction', ALI + 'One person doing two things at once.', [['Kuuntelen musiikkia, samalla kun siivoan.', 'I listen to music while I clean.']], K],
+    ['heti kun', 'as soon as', 'conjunction', ALI + 'heti = right away.', [['Soitan sinulle, heti kun pääsen kotiin.', 'I\'ll call you as soon as I get home.']], K],
+    ['aina kun', 'whenever, every time', 'conjunction', ALI + 'aina = always.', [['Aina kun sataa, lapset leikkivät sisällä.', 'Whenever it rains, the children play inside.']], K],
+    ['siksi, että', 'because (that\'s why)', 'conjunction', ALI + 'Stronger than koska: it points to the reason. Same: sen takia, että / sen vuoksi, että.', [['Jäin kotiin siksi, että olin sairas.', 'I stayed at home because I was ill.']], K],
+    ['niin että', 'so that (result)', 'conjunction', ALI + 'The result of something: Puhuin hitaasti, niin että kaikki ymmärsivät. Compare jotta = so that (purpose).', [['Puhuin hitaasti, niin että kaikki ymmärsivät.', 'I spoke slowly, so everyone understood.']], K],
+    ['sen sijaan, että', 'instead of (doing)', 'conjunction', ALI + 'sijaan = instead.', [['Kävelin töihin sen sijaan, että olisin ajanut autolla.', 'I walked to work instead of driving.']], K],
+    ['siitä huolimatta, että', 'despite the fact that', 'conjunction', ALI + '= vaikka, but more formal. huolimatta = despite.', [['Hän tuli töihin siitä huolimatta, että oli väsynyt.', 'They came to work despite being tired.']], K],
+    ['paitsi että', 'except that', 'conjunction', ALI + 'paitsi = except.', [['Kaikki meni hyvin, paitsi että myöhästyin.', 'Everything went well, except that I was late.']], K],
+    ['ikään kuin', 'as if, as though', 'conjunction', ALI + 'Often with the conditional: ikään kuin mitään ei olisi tapahtunut.', [['Hän hymyili, ikään kuin mitään ei olisi tapahtunut.', 'They smiled as if nothing had happened.']], K],
+  ];
+  const ALSO_IN_V31 = Object.fromEntries(['ja', 'eli', 'tai', 'vai', 'mutta', 'vaan', 'sillä', 'joten', 'että', 'jotta', 'koska', 'kun', 'jos', 'vaikka', 'kuin', 'ennen kuin', 'kun taas'].map((w) => [w, ['Conjunctions']]));
+
   // Daycare sub-categories also belong to Daycare, and every verb also to Verbs.
-  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30).map((r) => {
+  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31).map((r) => {
     let cats = [].concat(r[5]);
     if (/^Daycare|^Talking to parents$|^ECEC terms$|^Child development$|^Planning & documentation$|^Support & inclusion$|^Words learnt during internship$/.test(cats[0]) && cats[0] !== 'Daycare') cats.push('Daycare');
     if (r[2] === 'verb' && !/^Spoken Finnish$|^Slang$/.test(cats[0])) cats.push('Verbs');
@@ -3048,7 +3080,7 @@
   const L = root.VocabLevels || (typeof require === 'function' ? require('./levels.js') : null);
   const now = Date.now();
   // The version each tagged word was added in (v4 onwards).
-  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30].flatMap((list, n) => list.map(() => n + 4));
+  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31].flatMap((list, n) => list.map(() => n + 4));
   const rows = raw.map((r) => r.concat(1)).concat(v2.map((r) => r.concat(2)), v3.map((r) => r.concat(3)), tagged.map((r, i) => r.concat(since[i])));
   const words = rows.map((r, i) => ({
     id: 'w-starter-' + i,
@@ -3057,7 +3089,7 @@
     partOfSpeech: r[2],
     definition: r[3],
     examples: r[4].map(([fi, en]) => ({ fi, en })),
-    categoryIds: Array.from(new Set([].concat(r[5], ALSO_IN[r[0]] || [], ALSO_IN_V11[r[0]] || [], ALSO_IN_V12[r[0]] || [], ALSO_IN_V13[r[0]] || [], ALSO_IN_V14[r[0]] || [], ALSO_IN_V15[r[0]] || [], ALSO_IN_V16[r[0]] || [], ALSO_IN_V17[r[0]] || [], ALSO_IN_V18[r[0]] || [], ALSO_IN_V19[r[0]] || [], ALSO_IN_V22[r[0]] || [], ALSO_IN_V23[r[0]] || [], ALSO_IN_V24[r[0]] || [], ALSO_IN_V25[r[0]] || [], ALSO_IN_V27[r[0]] || [], ALSO_IN_V28[r[0]] || [], ALSO_IN_V28B[r[0]] || [], ALSO_IN_V29[r[0]] || [], ALSO_IN_V30[r[0]] || []).map(id))),
+    categoryIds: Array.from(new Set([].concat(r[5], ALSO_IN[r[0]] || [], ALSO_IN_V11[r[0]] || [], ALSO_IN_V12[r[0]] || [], ALSO_IN_V13[r[0]] || [], ALSO_IN_V14[r[0]] || [], ALSO_IN_V15[r[0]] || [], ALSO_IN_V16[r[0]] || [], ALSO_IN_V17[r[0]] || [], ALSO_IN_V18[r[0]] || [], ALSO_IN_V19[r[0]] || [], ALSO_IN_V22[r[0]] || [], ALSO_IN_V23[r[0]] || [], ALSO_IN_V24[r[0]] || [], ALSO_IN_V25[r[0]] || [], ALSO_IN_V27[r[0]] || [], ALSO_IN_V28[r[0]] || [], ALSO_IN_V28B[r[0]] || [], ALSO_IN_V29[r[0]] || [], ALSO_IN_V30[r[0]] || [], ALSO_IN_V31[r[0]] || []).map(id))),
     level: L ? L.levelFor(r[0], [].concat(r[5])[0]) : '',
     notes: '',
     stats: { correct: 0, wrong: 0 },
@@ -3082,7 +3114,7 @@
    * Each entry has the FIXES number it was added in (v), so a saved word only gets the newer ones.
    * Bump FIXES when adding entries.
    */
-  const FIXES = 25;
+  const FIXES = 26;
   const fixes = [
     { finnish: 'eilen', definition: 'toissa päivänä = the day before yesterday.' },
     { finnish: 'aamupäivä', english: 'morning (before noon)', definition: 'aamupäivällä = in the late morning.',
@@ -3136,6 +3168,7 @@
     { v: 23, finnish: 'puolukka', definition: 'Stem: puolukan.', examples: [{ fi: 'Puolukasta tehdään hilloa.', en: 'Jam is made from lingonberries.' }] },
     ...Object.entries(ALSO_IN_V29).map(([finnish, cats]) => ({ v: 24, finnish, addCategories: cats.map(id) })),
     ...Object.entries(ALSO_IN_V30).map(([finnish, cats]) => ({ v: 25, finnish, addCategories: cats.map(id) })),
+    ...Object.entries(ALSO_IN_V31).map(([finnish, cats]) => ({ v: 26, finnish, addCategories: cats.map(id) })),
     { v: 19, finnish: 'mahtaa', english: 'I wonder; can, may', definition: 'Type 1 · mahtaa · mahtoi (past). Mahtaako hän tulla? = I wonder if they\'re coming.' },
   ].map((f) => Object.assign({ v: 1 }, f));
 
