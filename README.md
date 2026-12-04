@@ -78,6 +78,9 @@ with Quizlet-style mini games.
   Generated from a table in `js/plurals.js`. **✍️ Fill the gap**: 72 sentences where the form isn't
   named: work out which plural form fits (*Lapset leikkivät ___ (puisto)* → *puistoissa*). Spelling counts: no typos
   are forgiven here, in Plural forms or in KPT.
+- **📘 Grammar**: a tab of short lessons to read (tables, examples with 🔊), each with its own practice:
+  **Verb types** (which type is it? and the present tense) and **the past tense, imperfekti** (puhuin, söin,
+  halusin, t → s, and the negative en puhunut / emme puhuneet).
 - **Mix, Choose or Type**: in Number practice, Which case?, KPT and Plural forms each question is either chosen from
   options or written, at random (Mix, the default). You can also pick Choose only or Type only.
 - **Your own mini games**: save one or more game types, the categories, direction and round size

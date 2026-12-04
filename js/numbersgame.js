@@ -109,10 +109,10 @@
     const exercises = N.round(set, ROUND);
     const m = mode(cfg);
     // With Mix, each question is chosen or typed at random (typed when it has no options to choose from).
-    const qmode = (ex) => (ex.options && ex.options.length > 1 ? (m === 'mix' ? (Math.random() < 0.5 ? 'choose' : 'type') : m) : 'type');
+    const qmode = (ex) => (ex.chooseOnly ? 'choose' : ex.options && ex.options.length > 1 ? (m === 'mix' ? (Math.random() < 0.5 ? 'choose' : 'type') : m) : 'type');
     exercises.forEach((ex) => { ex.qmode = qmode(ex); });
     // What the 🔊 button reads: the whole sentence in Which case?, otherwise the answer.
-    const sayIt = (ex) => (ex.digits ? ex.shown.replace(/[“”]/g, '') : cfg.sentence && ex.context ? ex.context.replace('___', ex.answer) : ex.answer);
+    const sayIt = (ex) => (ex.say ? ex.say : ex.digits ? ex.shown.replace(/[“”]/g, '') : cfg.sentence && ex.context ? ex.context.replace('___', ex.answer) : ex.answer);
     let i = 0;
     const results = [];
     view.innerHTML = '<section class="page narrow"><div id="num-game"></div></section>';
@@ -229,5 +229,11 @@
   root.NumbersGame = { renderList: (view) => renderList(view, NUMBERS), play: (view, set) => play(view, set, NUMBERS), stop };
   root.CasesGame = { renderList: (view) => renderList(view, CASES), play: (view, set) => play(view, set, CASES), stop };
   root.KptGame = { renderList: (view) => renderList(view, KPT), play: (view, set) => play(view, set, KPT), stop };
+  // Grammar: one drill config per lesson, so Exit and Done go back to the lesson.
+  const grammarCfg = (lesson) => ({
+    src: () => root.VocabGrammar, hash: '#/grammar/' + lesson, title: '📘 Grammar', modeKey: 'grAnswer', bestKey: 'grBest', sentence: true,
+    check: (typed, ex) => root.VocabGrammar.check(typed, ex),
+  });
+  root.DrillEngine = { play: (view, lesson, set) => play(view, set, grammarCfg(lesson)), mode: (key) => mode({ modeKey: key }), best: (key, set) => best({ bestKey: key }, set), stop };
   root.PluralsGame = { renderList: (view) => renderList(view, PLURALS), play: (view, set) => play(view, set, PLURALS), stop };
 })(window);

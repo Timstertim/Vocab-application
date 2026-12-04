@@ -485,3 +485,13 @@ select { max-width: 100%; text-overflow: ellipsis; }
 .rules p { margin: .3rem 0; }
 .rules-table { border-collapse: collapse; width: 100%; max-width: 30rem; font-size: .95rem; }
 .rules-table th, .rules-table td { text-align: left; padding: .25rem .5rem; border-bottom: 1px solid var(--border); }
+
+/* Grammar lessons */
+.gr-list { display: flex; flex-direction: column; gap: .6rem; }
+.gr-lesson .gr-section { margin: 1rem 0; }
+.gr-lesson .gr-section h2 { margin: 0 0 .5rem; font-size: 1.1rem; }
+.gr-lesson .gr-section p { line-height: 1.6; }
+.gr-table-wrap { overflow-x: auto; margin: .6rem 0; }
+.gr-table th[scope], .gr-table tbody th { color: var(--muted); font-weight: 600; }
+.gr-examples { list-style: none; padding: 0; margin: .6rem 0 0; }
+.gr-examples li { padding: .35rem 0; border-top: 1px solid var(--border); }
