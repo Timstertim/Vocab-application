@@ -36,3 +36,12 @@ test('grammar: rounds have exactly one right option, and spelling is strict', ()
   assert.equal(G.check('antoin', imp).correct, false);
   assert.equal(G.check('anoin', imp).correct, false);
 });
+
+test('grammar: a wrong answer can show the verb type, and the type is right for every verb', () => {
+  for (const [verb, n] of G.WHICH) assert.equal(G.typeOf(verb), n, verb);
+  for (const ex of G.exercises('verbtypes').concat(G.exercises('imperfekti'))) {
+    assert.ok(ex.summary && ex.summary.title && ex.summary.spot && ex.summary.rule, ex.shown);
+  }
+  assert.match(G.summary('imp-pos', 'tavata').rule, /tapasin/);
+  assert.match(G.summary('vt-present', 'olla').title, /irregular/);
+});

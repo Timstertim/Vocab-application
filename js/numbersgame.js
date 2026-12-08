@@ -162,6 +162,7 @@
           (ex.en ? '<p class="muted small">' + esc(ex.en) + '</p>' : '') +
           (ex.accept.length && !ex.digits ? '<p class="muted small">Also correct: ' + ex.accept.slice(0, 2).map((a) => '<span lang="fi">' + esc(a) + '</span>').join(' · ') + '</p>' : '') +
           '<p class="muted small">' + esc(ex.note) + '</p>' +
+          (!ok && ex.summary ? '<div class="gr-summary"><strong>📘 ' + esc(ex.summary.title) + '</strong><p><b>How to spot it:</b> ' + esc(ex.summary.spot) + '</p><p>' + esc(ex.summary.rule) + '</p></div>' : '') +
           '<button class="btn" data-act="next">Continue <kbd>Enter</kbd></button>';
         fb.querySelector('[data-act=next]').onclick = next;
         fb.querySelector('[data-act=next]').focus();

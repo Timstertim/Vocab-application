@@ -495,3 +495,5 @@ select { max-width: 100%; text-overflow: ellipsis; }
 .gr-table th[scope], .gr-table tbody th { color: var(--muted); font-weight: 600; }
 .gr-examples { list-style: none; padding: 0; margin: .6rem 0 0; }
 .gr-examples li { padding: .35rem 0; border-top: 1px solid var(--border); }
+.gr-summary { text-align: left; margin: .6rem 0; padding: .6rem .8rem; border-radius: 10px; background: var(--primary-soft); font-size: .9rem; }
+.gr-summary p { margin: .3rem 0; }

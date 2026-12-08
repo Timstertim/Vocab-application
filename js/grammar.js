@@ -99,6 +99,17 @@
     ['haluta', 4, 'Vowel + ta (-uta).'], ['pelata', 4, 'Vowel + ta (-ata).'], ['siivota', 4, 'Vowel + ta (-ota).'], ['herätä', 4, 'Vowel + tä (-ätä).'],
     ['tavata', 4, 'Vowel + ta (-ata).'], ['osata', 4, 'Vowel + ta (-ata).'],
     ['tarvita', 5, '-ita.'], ['valita', 5, '-ita.'], ['häiritä', 5, '-itä.'],
+    ['nukkua', 1, 'Two vowels at the end (u + a).'], ['kirjoittaa', 1, 'Two vowels at the end (aa).'], ['ymmärtää', 1, 'Two vowels at the end (ää).'],
+    ['odottaa', 1, 'Two vowels at the end (aa).'], ['auttaa', 1, 'Two vowels at the end (aa).'], ['istua', 1, 'Two vowels at the end (u + a).'],
+    ['itkeä', 1, 'Two vowels at the end (e + ä).'], ['lähteä', 1, 'Two vowels at the end (e + ä).'], ['muistaa', 1, 'Two vowels at the end (aa).'],
+    ['alkaa', 1, 'Two vowels at the end (aa).'], ['etsiä', 1, 'Two vowels at the end (i + ä).'], ['soittaa', 1, 'Two vowels at the end (aa).'],
+    ['myydä', 2, 'Ends in -dä.'], ['uida', 2, 'Ends in -da.'], ['viedä', 2, 'Ends in -dä.'], ['jäädä', 2, 'Ends in -dä.'], ['imuroida', 2, 'Ends in -da.'], ['nähdä', 2, 'Ends in -dä (irregular: näen, näkee).'],
+    ['kuunnella', 3, '-lla: two consonants + a.'], ['ajatella', 3, '-lla: two consonants + a.'], ['jutella', 3, '-lla: two consonants + a.'],
+    ['olla', 3, '-lla: two consonants + a (irregular: olen, on, ovat).'], ['julkaista', 3, '-sta: two consonants + a.'], ['hymyillä', 3, '-llä: two consonants + ä.'], ['kuulla', 3, '-lla: two consonants + a.'],
+    ['tilata', 4, 'Vowel + ta (-ata).'], ['vastata', 4, 'Vowel + ta (-ata).'], ['avata', 4, 'Vowel + ta (-ata).'], ['hypätä', 4, 'Vowel + tä (-ätä).'],
+    ['luvata', 4, 'Vowel + ta (-ata).'], ['pudota', 4, 'Vowel + ta (-ota).'], ['maata', 4, 'Vowel + ta (-ata): makaan, makaa.'],
+    ['mainita', 5, '-ita.'], ['merkitä', 5, '-itä.'], ['ansaita', 5, '-ita.'], ['hallita', 5, '-ita.'],
+    ['paeta', 6, '-eta: pakenen = I escape.'], ['lyhetä', 6, '-etä: becoming shorter.'], ['vaaleta', 6, '-eta: becoming lighter.'],
     ['vanheta', 6, '-eta: becoming older.'], ['lämmetä', 6, '-etä: becoming warmer.'], ['kylmetä', 6, '-etä: becoming colder.'],
   ];
 
@@ -133,6 +144,28 @@
     ['vt-present', 'Me ___ punaisen.', 'valita', 'valitsemme', ['valitamme', 'valimme', 'valitsevat'], 'Type 5: vali- + tse + mme.', 'We\'ll choose the red one.'],
     ['vt-present', 'Ilma ___ keväällä.', 'lämmetä', 'lämpenee', ['lämmetää', 'lämmenee', 'lämpee'], 'Type 6: -ne- + the vowel doubles. KPT: mm → mp.', 'The weather gets warmer in spring.'],
     ['vt-present', 'Me kaikki ___.', 'vanheta', 'vanhenemme', ['vanhetamme', 'vanhemme', 'vanhenevat'], 'Type 6: vanhene- + mme.', 'We all get older.'],
+    ['vt-present', 'Minä ___ hyvin.', 'nukkua', 'nukun', ['nukkun', 'nukkuu', 'nukumme'], 'Type 1: weak grade in minä: kk → k.', 'I sleep well.'],
+    ['vt-present', 'Hän ___ kirjettä.', 'kirjoittaa', 'kirjoittaa', ['kirjoitaa', 'kirjoita', 'kirjoitan'], 'Type 1, hän: the stem kirjoitta- ends in a, so it doubles: kirjoittaa (strong tt).', 'They\'re writing a letter.'],
+    ['vt-present', 'Minä ___ bussia.', 'odottaa', 'odotan', ['odottan', 'odottaa', 'odotamme'], 'Type 1: weak grade in minä: tt → t.', 'I\'m waiting for the bus.'],
+    ['vt-present', 'Me ___ sinua.', 'auttaa', 'autamme', ['auttamme', 'auttavat', 'autan'], 'Type 1: weak grade in me: tt → t.', 'We\'ll help you.'],
+    ['vt-present', 'Juna ___ kello kuusi.', 'lähteä', 'lähtee', ['lähdee', 'lähtää', 'lähte'], 'Type 1, hän: strong grade (t) and the vowel doubles.', 'The train leaves at six.'],
+    ['vt-present', 'Minä ___ nyt.', 'lähteä', 'lähden', ['lähten', 'lähtee', 'lähdän'], 'Type 1, minä: weak grade t → d.', 'I\'m leaving now.'],
+    ['vt-present', 'Minä ___ avaimia.', 'etsiä', 'etsin', ['etsiän', 'etsii', 'etsimme'], 'Type 1: etsi- + n.', 'I\'m looking for the keys.'],
+    ['vt-present', 'Hän ___ autoaan.', 'myydä', 'myy', ['myyy', 'myydää', 'myyn'], 'Type 2, hän: nothing is added.', 'They\'re selling their car.'],
+    ['vt-present', 'Me ___ järvessä.', 'uida', 'uimme', ['uidamme', 'uivat', 'uin'], 'Type 2: ui- + mme.', 'We swim in the lake.'],
+    ['vt-present', 'Minä ___ lapset päiväkotiin.', 'viedä', 'vien', ['viedän', 'vie', 'viemme'], 'Type 2: vie- + n.', 'I take the children to daycare.'],
+    ['vt-present', 'He ___ kotiin.', 'jäädä', 'jäävät', ['jäädävät', 'jää', 'jäämme'], 'Type 2: jää- + vät.', 'They\'re staying at home.'],
+    ['vt-present', 'Minä ___ radiota.', 'kuunnella', 'kuuntelen', ['kuunnelen', 'kuuntelee', 'kuunnellen'], 'Type 3: the present is strong: nn → nt.', 'I listen to the radio.'],
+    ['vt-present', 'Me ___ kahvilla.', 'jutella', 'juttelemme', ['jutelemme', 'jutellemme', 'juttelevat'], 'Type 3: the present is strong: t → tt.', 'We chat over coffee.'],
+    ['vt-present', 'Sinä ___ väsynyt.', 'olla', 'olet', ['olen', 'on', 'olette'], 'olla is irregular: olen, olet, on, olemme, olette, ovat.', 'You\'re tired.'],
+    ['vt-present', 'Hän ___ aina.', 'hymyillä', 'hymyilee', ['hymyillee', 'hymyilä', 'hymyilen'], 'Type 3: hymyile- and the vowel doubles.', 'They\'re always smiling.'],
+    ['vt-present', 'Minä ___ ruokaa netistä.', 'tilata', 'tilaan', ['tilan', 'tilaa', 'tilatan'], 'Type 4: tilaa- + n.', 'I order food online.'],
+    ['vt-present', 'Hän ___ puhelimeen.', 'vastata', 'vastaa', ['vastaaa', 'vastata', 'vastaan'], 'Type 4, hän: the stem already ends in aa.', 'They answer the phone.'],
+    ['vt-present', 'Minä ___ ikkunan.', 'avata', 'avaan', ['avan', 'avaa', 'avatan'], 'Type 4: avaa- + n.', 'I\'ll open the window.'],
+    ['vt-present', 'Lapsi ___ sohvalla.', 'maata', 'makaa', ['maataa', 'makaan', 'maa'], 'Type 4 with KPT the other way: maata → makaa (a k appears).', 'The child is lying on the sofa.'],
+    ['vt-present', 'Hän ___ hyvin.', 'ansaita', 'ansaitsee', ['ansaitee', 'ansaitseen', 'ansaitsen'], 'Type 5: ansai- + tse + the vowel doubles.', 'They earn well.'],
+    ['vt-present', 'Päivät ___ syksyllä.', 'lyhetä', 'lyhenevät', ['lyhetävät', 'lyhenee', 'lyhenivät'], 'Type 6: lyhene- + vät.', 'The days get shorter in autumn.'],
+    ['vt-present', 'Hän ___ talon.', 'omistaa', 'omistaa', ['omistaaa', 'omista', 'omistan'], 'Type 1, hän: the stem omista- ends in a, so it doubles.', 'They own a house.'],
     ['vt-present', 'He ___ kotona.', 'olla', 'ovat', ['olevat', 'olla', 'on'], 'olla is irregular: olen, olet, on, olemme, olette, ovat.', 'They\'re at home.'],
 
     // Past tense.
@@ -166,6 +199,31 @@
     ['imp-pos', 'Minä ___ apua.', 'tarvita', 'tarvitsin', ['tarvisin', 'tarvitin', 'tarvitsen'], 'Type 5: -tse- → -tsi-.', 'I needed help.'],
     ['imp-pos', 'Hän ___ sinisen.', 'valita', 'valitsi', ['valisi', 'valitsee', 'valiti'], 'Type 5: vali + tsi.', 'They chose the blue one.'],
     ['imp-pos', 'Ilma ___ nopeasti.', 'lämmetä', 'lämpeni', ['lämmeni', 'lämpenee', 'lämmetsi'], 'Type 6: -ne- → -ni-. KPT: mm → mp.', 'The weather warmed up quickly.'],
+    ['imp-pos', 'Minä ___ hyvin.', 'nukkua', 'nukuin', ['nukkuin', 'nukui', 'nukun'], 'u stays: nuku + i + n. Weak grade kk → k in minä.', 'I slept well.'],
+    ['imp-pos', 'Hän ___ kirjeen.', 'kirjoittaa', 'kirjoitti', ['kirjoittoi', 'kirjoiti', 'kirjoittaa'], 'A long verb, so the a disappears: kirjoitt + i. Strong tt in hän.', 'They wrote a letter.'],
+    ['imp-pos', 'Me ___ bussia puoli tuntia.', 'odottaa', 'odotimme', ['odotoimme', 'odottimme', 'odotamme'], 'A long verb, so the a disappears. Weak tt → t in me.', 'We waited for the bus for half an hour.'],
+    ['imp-pos', 'Juna ___ ajoissa.', 'lähteä', 'lähti', ['lähdi', 'lähtei', 'lähtee'], 'e disappears: läht + i. Strong grade in hän.', 'The train left on time.'],
+    ['imp-pos', 'Minä ___ eilen aikaisin.', 'lähteä', 'lähdin', ['lähtin', 'lähdein', 'lähden'], 'e disappears: lähd + i + n. Weak grade t → d in minä.', 'I left early yesterday.'],
+    ['imp-pos', 'Hän ___ autoa koko illan.', 'ajaa', 'ajoi', ['aji', 'ajai', 'ajaa'], 'First vowel a, so a → o: ajo + i.', 'They drove all evening.'],
+    ['imp-pos', 'Vauva ___ koko yön.', 'itkeä', 'itki', ['itkei', 'itkee', 'itkoi'], 'e disappears: itk + i.', 'The baby cried all night.'],
+    ['imp-pos', 'Minä ___ vastauksen.', 'muistaa', 'muistin', ['muistoin', 'muistain', 'muistan'], 'First vowel u, so the a disappears: muist + i + n.', 'I remembered the answer.'],
+    ['imp-pos', 'Elokuva ___ seitsemältä.', 'alkaa', 'alkoi', ['alki', 'alkai', 'alkaa'], 'First vowel a, so a → o: alko + i.', 'The film started at seven.'],
+    ['imp-pos', 'Minä ___ häntä.', 'auttaa', 'autoin', ['autin', 'auttoin', 'autan'], 'First vowel a, so a → o. Weak grade tt → t in minä.', 'I helped them.'],
+    ['imp-pos', 'Hän ___ minulta apua.', 'pyytää', 'pyysi', ['pyyti', 'pyysii', 'pyytää'], 't → s: pyytää → pyysi.', 'They asked me for help.'],
+    ['imp-pos', 'Hän ___ talonsa.', 'myydä', 'myi', ['myyi', 'myy', 'myyti'], 'Type 2: myy → my + i.', 'They sold their house.'],
+    ['imp-pos', 'Hän ___ järvessä.', 'uida', 'ui', ['uii', 'uidi', 'uisi'], 'Type 2: ui + i = ui (the two i\'s become one).', 'They swam in the lake.'],
+    ['imp-pos', 'Minä ___ lapset päiväkotiin.', 'viedä', 'vein', ['viein', 'vien', 'viin'], 'Type 2: vie → ve + i + n.', 'I took the children to daycare.'],
+    ['imp-pos', 'Minä ___ kotiin.', 'jäädä', 'jäin', ['jääin', 'jään', 'jäädin'], 'Type 2: jää → jä + i + n.', 'I stayed at home.'],
+    ['imp-pos', 'Minä ___ radiota.', 'kuunnella', 'kuuntelin', ['kuuntelein', 'kuunnelin', 'kuuntelen'], 'Type 3: kuuntel + i + n (strong nt, like the present).', 'I listened to the radio.'],
+    ['imp-pos', 'Me ___ kauan.', 'jutella', 'juttelimme', ['jutelimme', 'juttelemme', 'juttelivat'], 'Type 3: juttel + i + mme.', 'We chatted for a long time.'],
+    ['imp-pos', 'Minä ___ ruokaa netistä.', 'tilata', 'tilasin', ['tilain', 'tilaan', 'tilatin'], 'Type 4: tila + si + n.', 'I ordered food online.'],
+    ['imp-pos', 'Hän ___ kysymykseen.', 'vastata', 'vastasi', ['vastai', 'vastaa', 'vastatsi'], 'Type 4: vasta + si.', 'They answered the question.'],
+    ['imp-pos', 'Minä ___ ikkunan.', 'avata', 'avasin', ['avain', 'avaan', 'avatin'], 'Type 4: ava + si + n.', 'I opened the window.'],
+    ['imp-pos', 'Lapsi ___ sohvalla.', 'maata', 'makasi', ['maasi', 'makaa', 'maatasi'], 'Type 4: maka + si (a k appears, like makaan).', 'The child lay on the sofa.'],
+    ['imp-pos', 'Hän ___ tulla.', 'luvata', 'lupasi', ['luvasi', 'lupaa', 'lupaisi'], 'Type 4: lupa + si (strong p, like lupaan).', 'They promised to come.'],
+    ['imp-pos', 'Puhelin ___ lattialle.', 'pudota', 'putosi', ['pudosi', 'putoi', 'putoaa'], 'Type 4: puto + si (strong t, like putoan).', 'The phone fell on the floor.'],
+    ['imp-pos', 'Hän ___ asian kokouksessa.', 'mainita', 'mainitsi', ['mainisi', 'mainiti', 'mainitsee'], 'Type 5: maini + tsi.', 'They mentioned it in the meeting.'],
+    ['imp-pos', 'Päivät ___ nopeasti.', 'lyhetä', 'lyhenivät', ['lyhetivät', 'lyhenevät', 'lyhensivät'], 'Type 6: lyhe + ni + vät.', 'The days got shorter quickly.'],
     ['imp-pos', 'Eilen me ___ kotona.', 'olla', 'olimme', ['olemme', 'olimmme', 'olivat'], 'olla: olin, olit, oli, olimme, olitte, olivat.', 'Yesterday we were at home.'],
     ['imp-pos', 'Lapset ___ väsyneitä.', 'olla', 'olivat', ['olevat', 'ovat', 'olimme'], 'olla, he: olivat.', 'The children were tired.'],
 
@@ -183,12 +241,77 @@
     ['imp-neg', 'Minä en ___ lähteä.', 'haluta', 'halunnut', ['halunut', 'haluanut', 'halusinut'], 'Type 4: halu + nnut (double n).', 'I didn\'t want to leave.'],
     ['imp-neg', 'Me emme ___ vastausta.', 'osata', 'osanneet', ['osaneet', 'osannut', 'osasimme'], 'Type 4: osa + nneet (plural).', 'We didn\'t know the answer.'],
     ['imp-neg', 'Hän ei ___ apua.', 'tarvita', 'tarvinnut', ['tarvitsenut', 'tarvitnut', 'tarvinneet'], 'Type 5: tarvi + nnut.', 'They didn\'t need help.'],
+    ['imp-neg', 'Minä en ___ bussia.', 'odottaa', 'odottanut', ['odotanut', 'odottaneet', 'odotin'], 'Type 1: odotta + nut (strong tt).', 'I didn\'t wait for the bus.'],
+    ['imp-neg', 'Hän ei ___ minua.', 'auttaa', 'auttanut', ['autanut', 'auttaneet', 'autoin'], 'Type 1: autta + nut (strong tt).', 'They didn\'t help me.'],
+    ['imp-neg', 'Me emme ___ mitään.', 'kuulla', 'kuulleet', ['kuuneet', 'kuullut', 'kuulimme'], 'Type 3: the l doubles: kuul → kuulleet (plural).', 'We didn\'t hear anything.'],
+    ['imp-neg', 'Juna ei ___ ajoissa.', 'lähteä', 'lähtenyt', ['lähdenyt', 'lähtinyt', 'lähteneet'], 'Type 1: lähte + nyt (strong t).', 'The train didn\'t leave on time.'],
+    ['imp-neg', 'Minä en ___ kirjettä.', 'kirjoittaa', 'kirjoittanut', ['kirjoitanut', 'kirjoittaneet', 'kirjoitin'], 'Type 1: kirjoitta + nut.', 'I didn\'t write the letter.'],
+    ['imp-neg', 'He eivät ___ kysymykseen.', 'vastata', 'vastanneet', ['vastaneet', 'vastannut', 'vastasivat'], 'Type 4: vasta + nneet (plural).', 'They didn\'t answer the question.'],
+    ['imp-neg', 'Hän ei ___ ikkunaa.', 'avata', 'avannut', ['avanut', 'avaanut', 'avasi'], 'Type 4: ava + nnut.', 'They didn\'t open the window.'],
+    ['imp-neg', 'Minä en ___ ruokaa.', 'tilata', 'tilannut', ['tilanut', 'tilaanut', 'tilasin'], 'Type 4: tila + nnut.', 'I didn\'t order food.'],
+    ['imp-neg', 'Hän ei ___ lapsia päiväkotiin.', 'viedä', 'vienyt', ['viedänyt', 'vienut', 'vei'], 'Type 2: vie + nyt (front vowels).', 'They didn\'t take the children to daycare.'],
+    ['imp-neg', 'Minä en ___ kotiin.', 'jäädä', 'jäänyt', ['jäädänyt', 'jäänut', 'jäin'], 'Type 2: jää + nyt.', 'I didn\'t stay at home.'],
+    ['imp-neg', 'Me emme ___ asiasta.', 'jutella', 'jutelleet', ['juttelleet', 'jutellut', 'juttelimme'], 'Type 3: from the infinitive (weak t): jutel → jutelleet.', 'We didn\'t chat about it.'],
+    ['imp-neg', 'Hän ei ___ apua.', 'pyytää', 'pyytänyt', ['pyydänyt', 'pyysinyt', 'pyytäneet'], 'Type 1: pyytä + nyt (strong tt).', 'They didn\'t ask for help.'],
+    ['imp-neg', 'Sinä et ___ mitään.', 'ymmärtää', 'ymmärtänyt', ['ymmärsinyt', 'ymmärränyt', 'ymmärtäneet'], 'Type 1: ymmärtä + nyt.', 'You didn\'t understand anything.'],
+    ['imp-neg', 'Lapsi ei ___ sängyssä.', 'maata', 'maannut', ['makannut', 'maanut', 'makasi'], 'Type 4: maa + nnut (no k: the -nut form is weak like the infinitive).', 'The child wasn\'t lying in bed.'],
     ['imp-neg', 'Minä en ___ kotona.', 'olla', 'ollut', ['olnut', 'olin', 'olleet'], 'olla: en ollut, emme olleet.', 'I wasn\'t at home.'],
     ['imp-neg', 'Te ette ___ kotona.', 'olla', 'olleet', ['ollut', 'olitte', 'olneet'], 'te → -neet: ette olleet.', 'You weren\'t at home.'],
     ['imp-neg', 'Hän ei ___ mitään.', 'tehdä', 'tehnyt', ['tekenyt', 'teinyt', 'tehdänyt'], 'tehdä → tehnyt.', 'They didn\'t do anything.'],
     ['imp-neg', 'Minä en ___ häntä.', 'nähdä', 'nähnyt', ['näkenyt', 'näinyt', 'nähnut'], 'nähdä → nähnyt.', 'I didn\'t see them.'],
     ['imp-neg', 'Me emme ___ ystäviä.', 'tavata', 'tavanneet', ['tapanneet', 'tavannut', 'tapasimme'], 'Type 4: the -nut form is weak like the infinitive: tava + nneet.', 'We didn\'t meet our friends.'],
   ];
+
+  // The verb type of a basic form, from its ending.
+  function typeOf(verb) {
+    const v = verb.toLowerCase();
+    if (v === 'olla') return 3;
+    if (/d[aä]$/.test(v)) return 2;
+    if (/[^aeiouyäö](l|n|r)[aä]$/.test(v) || /st[aä]$/.test(v)) return 3;
+    if (/it[aä]$/.test(v)) return 5;
+    if (/et[aä]$/.test(v)) return 6;
+    if (/[aeiouyäö]t[aä]$/.test(v)) return 4;
+    return 1;
+  }
+  const SPOT = {
+    1: 'Two vowels at the end: puhua, lukea, ostaa, kysyä.',
+    2: 'Ends in -da / -dä: syödä, juoda, saada, tehdä.',
+    3: 'Two consonants + a / ä (-la, -na, -ra, -sta): tulla, mennä, pestä, nousta.',
+    4: 'A vowel + ta / tä: haluta, pelata, tavata, herätä.',
+    5: 'Ends in -ita / -itä: tarvita, valita.',
+    6: 'Ends in -eta / -etä, often "becoming": vanheta, lämmetä.',
+  };
+  const PRESENT = {
+    1: 'Stem: take away the last -a / -ä → puhu-, luke-. Endings: -n, -t, the vowel doubles, -mme, -tte, -vat. KPT weak in minä, sinä, me, te: luen, luet, lukee, luemme, luette, lukevat.',
+    2: 'Stem: take away -da / -dä → syö-. hän adds nothing: syön, syöt, syö, syömme, syötte, syövät. Irregular: tehdä → teen, tekee; nähdä → näen, näkee.',
+    3: 'Stem: take away the last two letters, add -e → tule-, pese-: tulen, tulet, tulee, tulemme, tulette, tulevat. KPT: the present is strong (ajatella → ajattelen). olla: olen, olet, on, olemme, olette, ovat.',
+    4: 'Stem: take away -ta / -tä, add -a / -ä → halua-, pelaa-: haluan, haluat, haluaa, haluamme, haluatte, haluavat. KPT: the present is strong (tavata → tapaan, maata → makaan).',
+    5: 'Stem: -tse- → tarvitsen, tarvitset, tarvitsee, tarvitsemme, tarvitsette, tarvitsevat.',
+    6: 'Stem: -ne- → vanhenen, vanhenet, vanhenee, vanhenemme, vanhenette, vanhenevat (lämmetä → lämpenee).',
+  };
+  const PAST = {
+    1: 'Stem + i + ending. o, u, ö, y stay (puhuin); e, ä go (luin, elin); i + i = i (opin). a → o if the first vowel is a, e or i (annoin, ajoin), otherwise a goes (ostin, muistin) and always in long verbs (kirjoitin). Some t → s: tiesin, ymmärsin, pyysin. KPT strong in hän and he: luki, lukivat.',
+    2: 'The long vowel shortens, or the first of two vowels goes, + i: sain, söin, join, vein, myin. käydä → kävin, tehdä → tein, nähdä → näin.',
+    3: 'The present stem without -e, + i: tulin, menin, pesin, kuuntelin. olla → olin, olit, oli, olimme, olitte, olivat.',
+    4: 'Stem + si + ending: halusin, pelasin, avasin. KPT strong, like the present: tapasin, makasi, lupasi.',
+    5: '-tse- → -tsi-: tarvitsin, valitsit, mainitsi.',
+    6: '-ne- → -ni-: vanhenin, lämpeni, lyhenivät.',
+  };
+  const NEG = {
+    1: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 1: stem + nut, strong grade: puhunut, lukenut, odottanut. tietää → tiennyt.',
+    2: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 2: stem + nut: syönyt, juonut, saanut, vienyt. tehdä → tehnyt, nähdä → nähnyt.',
+    3: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 3: from the infinitive, the consonant doubles: tullut, mennyt, pessyt, kuunnellut. olla → ollut.',
+    4: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 4: -nnut from the infinitive (weak grade): halunnut, tavannut, avannut, maannut.',
+    5: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 5: -nnut: tarvinnut, valinnut.',
+    6: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 6: -nnut: vanhennut, lämmennyt.',
+  };
+  /** What a wrong answer shows: the verb's type and how that type works in this tense. */
+  function summary(drill, verb) {
+    const n = typeOf(verb);
+    const rule = drill === 'imp-pos' ? PAST : drill === 'imp-neg' ? NEG : PRESENT;
+    const head = (verb === 'olla' ? 'olla: type 3, irregular' : verb + ': type ' + n) + (drill === 'imp-pos' ? ' · past tense' : drill === 'imp-neg' ? ' · negative past' : '');
+    return { title: head, spot: SPOT[n], rule: rule[n] };
+  }
 
   const shuffle = (arr, rng) => {
     const a = arr.slice();
@@ -209,13 +332,13 @@
     const out = [];
     if (drills.includes('vt-which')) {
       for (const [verb, n, why] of WHICH) {
-        out.push({ kind: 'vt-which', shown: verb, task: 'Which verb type is it?', context: '', answer: T(n), accept: [String(n)], wrong: TYPES.filter((t) => t !== T(n)), note: why, en: '', strict: true, chooseOnly: true, say: verb });
+        out.push({ kind: 'vt-which', shown: verb, task: 'Which verb type is it?', context: '', answer: T(n), accept: [String(n)], wrong: TYPES.filter((t) => t !== T(n)), note: why, en: '', strict: true, chooseOnly: true, say: verb, summary: summary('vt-which', verb) });
       }
     }
     for (const [set2, sentence, base, answer, wrong, note, en] of ITEMS) {
       if (!drills.includes(set2)) continue;
       out.push({ kind: set2, shown: base, task: set2 === 'imp-neg' ? 'The negative past: -nut / -nyt or -neet' : set2 === 'imp-pos' ? 'Put the verb in the past tense' : 'Put the verb in the present tense',
-        context: sentence, answer, accept: [], wrong, note, en, strict: true });
+        context: sentence, answer, accept: [], wrong, note, en, strict: true, summary: summary(set2, base) });
     }
     return out;
   }
@@ -225,5 +348,5 @@
       Object.assign(ex, { options: shuffle([ex.answer].concat(shuffle(ex.wrong, rng).slice(0, 3)), rng) }));
   }
 
-  return { LESSONS, SETS, WHICH, ITEMS, lessonOf, exercises, round, check: Cases.check };
+  return { LESSONS, SETS, WHICH, ITEMS, typeOf, summary, lessonOf, exercises, round, check: Cases.check };
 });
