@@ -80,7 +80,8 @@ with Quizlet-style mini games.
   are forgiven here, in Plural forms or in KPT.
 - **📘 Grammar**: a tab of short lessons to read (tables, examples with 🔊), each with its own practice:
   **Verb types** (which type is it? and the present tense) and **the past tense, imperfekti** (puhuin, söin,
-  halusin, t → s, and the negative en puhunut / emme puhuneet)), **transitive and intransitive verbs** (avata / aueta),
+  halusin, t → s, and the negative en puhunut / emme puhuneet), **perfekti and pluskvamperfekti**
+  (olen käynyt, olin käynyt, and which tense to use), **transitive and intransitive verbs** (avata / aueta),
   **adverbs** (-sti, hyvin, nopeammin, parhaiten), the **plural partitive** and **plural genitive**, **comparatives and
   superlatives** in every case, and **argumentative writing** phrases (mielestäni, toisaalta, yhteenvetona…). A wrong answer also shows the verb's type: how to
   spot it and how that type works in the tense you're practising.
