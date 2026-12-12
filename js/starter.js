@@ -111,8 +111,10 @@
     C('Vaikutelmaverbit', '#7a55c7'),
     C('Environment', '#3f9a3a'),
     C('Conjunctions', '#5a6fb0'),
+    C('Renting & buying a home', '#b0703a'),
+    C('Essay phrases', '#8a4fa0'),
   ];
-  const VERSION = 31;
+  const VERSION = 32;
   // Since version 17 the daycare categories are one category, Daycare. The word lists below still name
   // the old ones; their words simply end up in Daycare.
   const MERGED_INTO_DAYCARE = ['Daycare: play', 'Daycare: safety', 'Daycare: instructions', 'Daycare: praise',
@@ -3069,8 +3071,71 @@
   ];
   const ALSO_IN_V31 = Object.fromEntries(['ja', 'eli', 'tai', 'vai', 'mutta', 'vaan', 'sillä', 'joten', 'että', 'jotta', 'koska', 'kun', 'jos', 'vaikka', 'kuin', 'ennen kuin', 'kun taas'].map((w) => [w, ['Conjunctions']]));
 
+  // Added in version 32: renting and buying a home; essay phrases.
+  const v32 = [
+    ['vuokrata', 'to rent', 'verb', 'Type 4 · minä vuokraan · hän vuokrasi (past). vuokrata asunto = to rent a flat (as a tenant or as the owner). vuokrata ulos = to rent out.', [['Vuokrasimme kaksion keskustasta.', 'We rented a two-room flat in the centre.']], ['Renting & buying a home', 'Home & housing']],
+    ['irtisanomisaika', 'notice period', 'noun', 'irtisanoa (to give notice) + aika. For a tenant usually one month, for the landlord 3–6 months. Stem: irtisanomisajan.', [['Irtisanomisaika on yksi kuukausi.', 'The notice period is one month.']], ['Renting & buying a home', 'Home & housing', 'Working life']],
+    ['irtisanominen', 'giving notice, termination', 'noun', 'From irtisanoa. Stem: irtisanomisen. irtisanomisilmoitus = notice of termination; tehdä irtisanominen kirjallisesti = give notice in writing.', [['Irtisanominen pitää tehdä kirjallisesti.', 'Notice must be given in writing.']], ['Renting & buying a home', 'Home & housing']],
+    ['vakuus', 'deposit, security', 'noun', 'Stem: vakuuden, vakuutta (t → d). For a rental flat usually 1–3 months\' rent (= takuuvuokra, vuokravakuus). Also security for a loan.', [['Maksoin vakuuden ennen muuttoa.', 'I paid the deposit before moving in.']], ['Renting & buying a home', 'Home & housing']],
+    ['vuokrankorotus', 'rent increase', 'noun', 'vuokra + korotus (raise). Often once a year, written in the rental agreement.', [['Vuokrankorotus tulee voimaan tammikuussa.', 'The rent increase comes into effect in January.']], ['Renting & buying a home', 'Home & housing']],
+    ['toistaiseksi voimassa oleva', 'open-ended, valid until further notice', 'phrase', 'toistaiseksi voimassa oleva vuokrasopimus = an open-ended lease. Opposite: määräaikainen = fixed-term.', [['Meillä on toistaiseksi voimassa oleva sopimus.', 'We have an open-ended agreement.']], ['Renting & buying a home', 'Home & housing']],
+    ['vuokra-asunto', 'rental flat', 'noun', 'Stem: vuokra-asunnon (nt → nn). asua vuokralla = to rent, live in a rented home.', [['Asun vuokra-asunnossa Vantaalla.', 'I live in a rented flat in Vantaa.']], ['Renting & buying a home', 'Home & housing']],
+    ['omistusasunto', 'owner-occupied home', 'noun', 'A home you own. asua omistusasunnossa. Stem: omistusasunnon.', [['He ostivat ensimmäisen omistusasunnon.', 'They bought their first own home.']], ['Renting & buying a home', 'Home & housing']],
+    ['asumisoikeusasunto', 'right-of-occupancy flat (Asumisoikeus, ASO)', 'noun', 'Between renting and owning: you pay a one-off fee (asumisoikeusmaksu) and a monthly charge.', [['Hän muutti asumisoikeusasuntoon.', 'They moved into a right-of-occupancy flat.']], ['Renting & buying a home', 'Home & housing']],
+    ['kalustettu', 'furnished', 'adjective', 'From kalustaa (to furnish), kaluste = furniture. Opposite: kalustamaton.', [['Asunto vuokrataan kalustettuna.', 'The flat is rented furnished.']], ['Renting & buying a home', 'Home & housing']],
+    ['asuntonäyttö', 'viewing (of a flat)', 'noun', 'Also just näyttö. yleisesittely = an open viewing for everyone. Stem: asuntonäytön.', [['Menemme asuntonäyttöön sunnuntaina.', 'We\'re going to a viewing on Sunday.']], ['Renting & buying a home', 'Home & housing']],
+    ['kiinteistönvälittäjä', 'estate agent, realtor', 'noun', 'kiinteistö (property) + välittäjä (agent). Also: välittäjä. Stem: kiinteistönvälittäjän.', [['Kiinteistönvälittäjä esitteli asunnon.', 'The estate agent showed us the flat.']], ['Renting & buying a home', 'Home & housing']],
+    ['välityspalkkio', 'agent\'s fee, commission', 'noun', 'välitys + palkkio (fee). Usually paid by the seller.', [['Myyjä maksaa välityspalkkion.', 'The seller pays the agent\'s fee.']], ['Renting & buying a home', 'Home & housing']],
+    ['velaton hinta', 'debt-free price', 'phrase', 'The price of a flat including its share of the housing company\'s loan (yhtiölaina). myyntihinta + velkaosuus = velaton hinta.', [['Asunnon velaton hinta on 200 000 euroa.', 'The debt-free price of the flat is 200,000 euros.']], ['Renting & buying a home', 'Home & housing']],
+    ['myyntihinta', 'selling price', 'noun', 'The price you pay the seller, without the housing company loan. Compare velaton hinta.', [['Myyntihinta on pienempi kuin velaton hinta.', 'The selling price is lower than the debt-free price.']], ['Renting & buying a home', 'Home & housing']],
+    ['yhtiövastike', 'maintenance charge (housing company fee)', 'noun', 'Paid monthly by the owner to the taloyhtiö. Also: hoitovastike, rahoitusvastike (for loans). Often just vastike.', [['Yhtiövastike on 250 euroa kuukaudessa.', 'The maintenance charge is 250 euros a month.']], ['Renting & buying a home', 'Home & housing']],
+    ['asunto-osakeyhtiö', 'housing company (As Oy)', 'noun', 'When you buy a flat, you buy shares (osakkeet) of the asunto-osakeyhtiö. Shortened As Oy. Same as taloyhtiö.', [['Asunto-osakeyhtiö päättää remonteista.', 'The housing company decides on renovations.']], ['Renting & buying a home', 'Home & housing']],
+    ['osake', 'share', 'noun', 'Stem: osakkeen, osaketta (k → kk). asunto-osake = the shares that give you a flat.', [['Hän omistaa osakkeita.', 'They own shares.']], ['Renting & buying a home', 'Home & housing', 'Banking & bills']],
+    ['asuntolaina', 'mortgage, home loan', 'noun', 'asunto + laina. ottaa asuntolaina = take out a mortgage. laina-aika = loan period, 25 years for example.', [['Otimme asuntolainan pankista.', 'We took out a mortgage from the bank.']], ['Renting & buying a home', 'Home & housing', 'Banking & bills']],
+    ['omarahoitusosuus', 'down payment, own contribution', 'noun', 'The part of the price you pay yourself, usually 10–15 %. Often: omat säästöt.', [['Omarahoitusosuus on kymmenen prosenttia.', 'The down payment is ten percent.']], ['Renting & buying a home', 'Home & housing', 'Banking & bills']],
+    ['käsiraha', 'deposit (when buying)', 'noun', 'Money paid when signing a preliminary agreement (esisopimus). Stem: käsirahan.', [['Maksoimme käsirahan heti.', 'We paid the deposit right away.']], ['Renting & buying a home', 'Home & housing']],
+    ['kauppakirja', 'deed of sale, purchase agreement', 'noun', 'kauppa + kirja. allekirjoittaa kauppakirja = sign the purchase agreement.', [['Allekirjoitimme kauppakirjan pankissa.', 'We signed the purchase agreement at the bank.']], ['Renting & buying a home', 'Home & housing']],
+    ['varainsiirtovero', 'transfer tax', 'noun', 'A tax the buyer pays when buying property: 1.5 % for flats (asunto-osakkeet), 3 % for a house. First-time buyers may be exempt.', [['Ostaja maksaa varainsiirtoveron.', 'The buyer pays the transfer tax.']], ['Renting & buying a home', 'Home & housing', 'Kela, taxes & forms']],
+    ['kuntotarkastus', 'condition inspection, survey', 'noun', 'kunto (condition) + tarkastus (inspection). Done before buying a house.', [['Talossa tehtiin kuntotarkastus.', 'A condition inspection was done on the house.']], ['Renting & buying a home', 'Home & housing']],
+    ['remontti', 'renovation', 'noun', 'Stem: remontin (tt → t). remontoida = to renovate. putkiremontti = pipe renovation (big and expensive!).', [['Taloyhtiössä on remontti ensi vuonna.', 'The housing company has a renovation next year.']], ['Renting & buying a home', 'Home & housing']],
+    ['putkiremontti', 'pipe renovation', 'noun', 'Replacing a building\'s water pipes; usually you have to move out for weeks. Slang: putkari.', [['Putkiremontti kestää kolme kuukautta.', 'The pipe renovation takes three months.']], ['Renting & buying a home', 'Home & housing']],
+    ['pinta-ala', 'area, floor area', 'noun', 'pinta (surface) + ala (area). Usually in neliöt / m².', [['Asunnon pinta-ala on 45 neliötä.', 'The flat\'s floor area is 45 square metres.']], ['Renting & buying a home', 'Home & housing']],
+    ['kunto', 'condition (of a thing); fitness', 'noun', 'Stem: kunnon, kuntoa (nt → nn). hyväkuntoinen = in good condition; remontin tarpeessa = in need of renovation.', [['Asunto on hyvässä kunnossa.', 'The flat is in good condition.']], ['Renting & buying a home', 'Home & housing']],
+    ['huoneisto', 'apartment, unit', 'noun', 'A more formal word for asunto, used in contracts and notices. Stem: huoneiston.', [['Huoneistossa on kaksi makuuhuonetta.', 'The apartment has two bedrooms.']], ['Renting & buying a home', 'Home & housing']],
+    ['vesimaksu', 'water charge', 'noun', 'Often a fixed monthly sum per person in a rental flat, or measured by a meter.', [['Vesimaksu on 20 euroa kuukaudessa per henkilö.', 'The water charge is 20 euros a month per person.']], ['Renting & buying a home', 'Home & housing', 'Banking & bills']],
+    ['asuntohakemus', 'housing application', 'noun', 'Applying for a rental flat from the city or a company (e.g. Heka, Sato, VVO).', [['Jätin asuntohakemuksen kaupungille.', 'I submitted a housing application to the city.']], ['Renting & buying a home', 'Home & housing']],
+    ['lemmikkieläin', 'pet', 'noun', 'Often just lemmikki. Some leases say lemmikkieläimet kielletty = no pets.', [['Saako asunnossa pitää lemmikkieläimiä?', 'Are pets allowed in the flat?']], ['Renting & buying a home', 'Home & housing']],
+    ['allekirjoittaa', 'to sign', 'verb', 'Type 1 · minä allekirjoitan · hän allekirjoitti (past) (tt → t). allekirjoitus = signature.', [['Allekirjoita sopimus tähän.', 'Sign the agreement here.']], ['Renting & buying a home', 'Home & housing', 'At the office']],
+    ['olen sitä mieltä, että', 'I\'m of the opinion that…', 'phrase', 'A stronger, more formal way to say mielestäni. Also: olen vahvasti sitä mieltä = I strongly believe.', [['Olen sitä mieltä, että koulupäivät ovat liian pitkiä.', 'I\'m of the opinion that school days are too long.']], ['Essay phrases', 'Opinions & discussion']],
+    ['olen osittain samaa mieltä', 'I partly agree', 'phrase', 'osittain = partly. Then: mutta… = but…', [['Olen osittain samaa mieltä, mutta en kokonaan.', 'I partly agree, but not completely.']], ['Essay phrases', 'Opinions & discussion']],
+    ['olen täysin eri mieltä', 'I completely disagree', 'phrase', 'täysin = completely. Also: olen täysin samaa mieltä = I completely agree.', [['Olen täysin eri mieltä kirjoittajan kanssa.', 'I completely disagree with the writer.']], ['Essay phrases', 'Opinions & discussion']],
+    ['toiseksi', 'secondly', 'adverb', 'After ensinnäkin (firstly). Then kolmanneksi (thirdly), lopuksi (finally).', [['Toiseksi, se on halvempaa.', 'Secondly, it\'s cheaper.']], ['Essay phrases', 'Opinions & discussion']],
+    ['yhteenvetona', 'in summary, to sum up', 'adverb', 'Starts the last paragraph of an essay. Also: lopuksi, kaiken kaikkiaan.', [['Yhteenvetona voin sanoa, että idea on hyvä.', 'In summary, I can say that the idea is good.']], ['Essay phrases', 'Opinions & discussion']],
+    ['kaiken kaikkiaan', 'all in all', 'phrase', 'Summing up your view at the end.', [['Kaiken kaikkiaan olen tyytyväinen.', 'All in all, I\'m satisfied.']], ['Essay phrases', 'Opinions & discussion']],
+    ['sen sijaan', 'instead', 'phrase', 'Sen sijaan että… = instead of… On its own: Hän ei tullut. Sen sijaan hän soitti.', [['Hän ei tullut. Sen sijaan hän soitti.', 'They didn\'t come. Instead they called.']], ['Essay phrases', 'Opinions & discussion']],
+    ['tämän vuoksi', 'for this reason, because of this', 'phrase', 'Also: tästä syystä, tämän takia, siksi.', [['Bussit ovat myöhässä. Tämän vuoksi moni ajaa autolla.', 'The buses are late. For this reason many people drive.']], ['Essay phrases', 'Opinions & discussion']],
+    ['tästä syystä', 'for this reason', 'phrase', 'syy = reason. Same as tämän vuoksi.', [['Tästä syystä kannatan ehdotusta.', 'For this reason I support the proposal.']], ['Essay phrases', 'Opinions & discussion']],
+    ['on totta, että', 'it\'s true that', 'phrase', 'Admitting the other side, often followed by mutta: On totta, että…, mutta…', [['On totta, että auto on kätevä, mutta se on kallis.', 'It\'s true that a car is handy, but it\'s expensive.']], ['Essay phrases', 'Opinions & discussion']],
+    ['on selvää, että', 'it\'s clear that', 'phrase', 'selvä = clear. Also: on tärkeää, että = it\'s important that.', [['On selvää, että tarvitsemme lisää opettajia.', 'It\'s clear that we need more teachers.']], ['Essay phrases', 'Opinions & discussion']],
+    ['päinvastoin', 'on the contrary; the other way round', 'adverb', 'Correcting a wrong idea: Se ei ole tylsää, päinvastoin!', [['Se ei ole tylsää, päinvastoin, se on hauskaa.', 'It isn\'t boring; on the contrary, it\'s fun.']], ['Essay phrases', 'Opinions & discussion']],
+    ['sitä vastoin', 'in contrast, whereas', 'phrase', 'Comparing two things: Kaupungissa on kiirettä. Maalla sitä vastoin on rauhallista.', [['Maalla sitä vastoin on rauhallista.', 'In the countryside, in contrast, it\'s peaceful.']], ['Essay phrases', 'Opinions & discussion']],
+    ['myöntää', 'to admit; to grant', 'verb', 'Type 1 · minä myönnän · hän myönsi (past) (nt → nn, t → s). Myönnän, että… = I admit that… Also: myöntää laina = grant a loan.', [['Myönnän, että olin väärässä.', 'I admit that I was wrong.']], ['Essay phrases', 'Opinions & discussion', 'Verbs']],
+    ['ennen kaikkea', 'above all', 'phrase', 'For the most important point.', [['Ennen kaikkea tarvitsemme aikaa.', 'Above all, we need time.']], ['Essay phrases', 'Opinions & discussion']],
+    ['toisin sanoen', 'in other words', 'phrase', 'Saying the same thing more simply.', [['Toisin sanoen meidän pitää säästää.', 'In other words, we have to save.']], ['Essay phrases', 'Opinions & discussion']],
+    ['loppujen lopuksi', 'in the end, after all', 'phrase', 'When thinking it all through: Loppujen lopuksi se ei ollut niin vaikeaa.', [['Loppujen lopuksi kaikki meni hyvin.', 'In the end everything went well.']], ['Essay phrases', 'Opinions & discussion']],
+    ['tutkimusten mukaan', 'according to research', 'phrase', 'mukaan = according to (+ genitive): asiantuntijoiden mukaan = according to experts.', [['Tutkimusten mukaan uni on tärkeää oppimiselle.', 'According to research, sleep is important for learning.']], ['Essay phrases', 'Opinions & discussion']],
+    ['monet ajattelevat, että', 'many people think that', 'phrase', 'Presenting a common view, often to argue against it. Also: usein sanotaan, että = it\'s often said that.', [['Monet ajattelevat, että suomi on vaikea kieli.', 'Many people think that Finnish is a difficult language.']], ['Essay phrases', 'Opinions & discussion']],
+    ['epäillä', 'to doubt; to suspect', 'verb', 'Type 3 · minä epäilen · hän epäili (past). Epäilen, että… = I doubt that…', [['Epäilen, että suunnitelma toimii.', 'I doubt that the plan will work.']], ['Essay phrases', 'Opinions & discussion', 'Verbs']],
+    ['väite', 'claim, argument', 'noun', 'Stem: väitteen, väitettä (t → tt). väittää = to claim.', [['Kirjoittajan väite on mielestäni väärä.', 'In my opinion the writer\'s claim is wrong.']], ['Essay phrases', 'Opinions & discussion']],
+    ['vasta-argumentti', 'counterargument', 'noun', 'vasta- (counter-) + argumentti. A good essay answers the counterarguments.', [['Kirjoita myös yksi vasta-argumentti.', 'Write one counterargument too.']], ['Essay phrases', 'Opinions & discussion']],
+    ['mitä tulee', 'as for, when it comes to', 'phrase', '+ illative: Mitä tulee hintaan, … = As for the price, …', [['Mitä tulee hintaan, se on liian korkea.', 'As for the price, it\'s too high.']], ['Essay phrases', 'Opinions & discussion']],
+    ['yhtäältä', 'on the one hand', 'adverb', 'Yhtäältä…, toisaalta… = On the one hand…, on the other hand…', [['Yhtäältä kaupunki on kallis, toisaalta siellä on töitä.', 'On the one hand the city is expensive; on the other, there are jobs there.']], ['Essay phrases', 'Opinions & discussion']],
+    ['silti', 'still, nevertheless', 'adverb', 'Similar to kuitenkin, but stronger: Se on kallis. Silti ostan sen.', [['Se on kallis, mutta ostan sen silti.', 'It\'s expensive, but I\'ll buy it anyway.']], ['Essay phrases', 'Opinions & discussion']],
+  ];
+  const ALSO_IN_V32 = Object.assign(Object.fromEntries(['neliö', 'sähkösopimus', 'vuokra', 'vuokralainen', 'vuokranantaja', 'vuokrasopimus', 'irtisanoa', 'takuuvuokra', 'taloyhtiö', 'isännöitsijä', 'huoltoyhtiö', 'laina', 'korko', 'kotivakuutus', 'muuttoilmoitus', 'yksiö', 'kaksio', 'kerrostalo', 'rivitalo', 'omakotitalo', 'asumistuki', 'asunto', 'muutto', 'määräaikainen', 'naapuri', 'parveke', 'pyykkitupa'].map((w) => [w, ['Renting & buying a home']])), Object.fromEntries(['mielestäni', 'samaa mieltä', 'eri mieltä', 'toisaalta', 'lisäksi', 'ensinnäkin', 'lopuksi', 'esimerkiksi', 'kuitenkin', 'siksi', 'mielipide', 'perustella', 'koska', 'vaikka', 'siitä huolimatta, että', 'sen sijaan, että', 'minusta tuntuu', 'kun taas', 'nimittäin', 'siis'].map((w) => [w, ['Essay phrases']])));
+
   // Daycare sub-categories also belong to Daycare, and every verb also to Verbs.
-  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31).map((r) => {
+  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32).map((r) => {
     let cats = [].concat(r[5]);
     if (/^Daycare|^Talking to parents$|^ECEC terms$|^Child development$|^Planning & documentation$|^Support & inclusion$|^Words learnt during internship$/.test(cats[0]) && cats[0] !== 'Daycare') cats.push('Daycare');
     if (r[2] === 'verb' && !/^Spoken Finnish$|^Slang$/.test(cats[0])) cats.push('Verbs');
@@ -3080,7 +3145,7 @@
   const L = root.VocabLevels || (typeof require === 'function' ? require('./levels.js') : null);
   const now = Date.now();
   // The version each tagged word was added in (v4 onwards).
-  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31].flatMap((list, n) => list.map(() => n + 4));
+  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32].flatMap((list, n) => list.map(() => n + 4));
   const rows = raw.map((r) => r.concat(1)).concat(v2.map((r) => r.concat(2)), v3.map((r) => r.concat(3)), tagged.map((r, i) => r.concat(since[i])));
   const words = rows.map((r, i) => ({
     id: 'w-starter-' + i,
@@ -3089,7 +3154,7 @@
     partOfSpeech: r[2],
     definition: r[3],
     examples: r[4].map(([fi, en]) => ({ fi, en })),
-    categoryIds: Array.from(new Set([].concat(r[5], ALSO_IN[r[0]] || [], ALSO_IN_V11[r[0]] || [], ALSO_IN_V12[r[0]] || [], ALSO_IN_V13[r[0]] || [], ALSO_IN_V14[r[0]] || [], ALSO_IN_V15[r[0]] || [], ALSO_IN_V16[r[0]] || [], ALSO_IN_V17[r[0]] || [], ALSO_IN_V18[r[0]] || [], ALSO_IN_V19[r[0]] || [], ALSO_IN_V22[r[0]] || [], ALSO_IN_V23[r[0]] || [], ALSO_IN_V24[r[0]] || [], ALSO_IN_V25[r[0]] || [], ALSO_IN_V27[r[0]] || [], ALSO_IN_V28[r[0]] || [], ALSO_IN_V28B[r[0]] || [], ALSO_IN_V29[r[0]] || [], ALSO_IN_V30[r[0]] || [], ALSO_IN_V31[r[0]] || []).map(id))),
+    categoryIds: Array.from(new Set([].concat(r[5], ALSO_IN[r[0]] || [], ALSO_IN_V11[r[0]] || [], ALSO_IN_V12[r[0]] || [], ALSO_IN_V13[r[0]] || [], ALSO_IN_V14[r[0]] || [], ALSO_IN_V15[r[0]] || [], ALSO_IN_V16[r[0]] || [], ALSO_IN_V17[r[0]] || [], ALSO_IN_V18[r[0]] || [], ALSO_IN_V19[r[0]] || [], ALSO_IN_V22[r[0]] || [], ALSO_IN_V23[r[0]] || [], ALSO_IN_V24[r[0]] || [], ALSO_IN_V25[r[0]] || [], ALSO_IN_V27[r[0]] || [], ALSO_IN_V28[r[0]] || [], ALSO_IN_V28B[r[0]] || [], ALSO_IN_V29[r[0]] || [], ALSO_IN_V30[r[0]] || [], ALSO_IN_V31[r[0]] || [], ALSO_IN_V32[r[0]] || []).map(id))),
     level: L ? L.levelFor(r[0], [].concat(r[5])[0]) : '',
     notes: '',
     stats: { correct: 0, wrong: 0 },
@@ -3114,7 +3179,7 @@
    * Each entry has the FIXES number it was added in (v), so a saved word only gets the newer ones.
    * Bump FIXES when adding entries.
    */
-  const FIXES = 26;
+  const FIXES = 27;
   const fixes = [
     { finnish: 'eilen', definition: 'toissa päivänä = the day before yesterday.' },
     { finnish: 'aamupäivä', english: 'morning (before noon)', definition: 'aamupäivällä = in the late morning.',
@@ -3169,6 +3234,7 @@
     ...Object.entries(ALSO_IN_V29).map(([finnish, cats]) => ({ v: 24, finnish, addCategories: cats.map(id) })),
     ...Object.entries(ALSO_IN_V30).map(([finnish, cats]) => ({ v: 25, finnish, addCategories: cats.map(id) })),
     ...Object.entries(ALSO_IN_V31).map(([finnish, cats]) => ({ v: 26, finnish, addCategories: cats.map(id) })),
+    ...Object.entries(ALSO_IN_V32).map(([finnish, cats]) => ({ v: 27, finnish, addCategories: cats.map(id) })),
     { v: 19, finnish: 'mahtaa', english: 'I wonder; can, may', definition: 'Type 1 · mahtaa · mahtoi (past). Mahtaako hän tulla? = I wonder if they\'re coming.' },
   ].map((f) => Object.assign({ v: 1 }, f));
 

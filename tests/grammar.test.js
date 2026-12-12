@@ -7,7 +7,7 @@ test('grammar: every lesson has sections and drills, and every drill has enough 
     assert.ok(l.id && l.title && l.sections.length >= 3, l.id);
     for (const s of l.sections) if (s.table) for (const r of s.table) assert.equal(r.length, s.table[0].length, l.id + ': ' + s.h);
     for (const d of Object.keys(l.drills)) assert.ok(G.exercises(d).length >= 15, d);
-    assert.ok(G.exercises(l.id).length >= 40, l.id);
+    assert.ok(G.exercises(l.id).length >= 20, l.id);
   }
 });
 

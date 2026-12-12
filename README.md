@@ -80,7 +80,9 @@ with Quizlet-style mini games.
   are forgiven here, in Plural forms or in KPT.
 - **📘 Grammar**: a tab of short lessons to read (tables, examples with 🔊), each with its own practice:
   **Verb types** (which type is it? and the present tense) and **the past tense, imperfekti** (puhuin, söin,
-  halusin, t → s, and the negative en puhunut / emme puhuneet). A wrong answer also shows the verb's type: how to
+  halusin, t → s, and the negative en puhunut / emme puhuneet)), **transitive and intransitive verbs** (avata / aueta),
+  **adverbs** (-sti, hyvin, nopeammin, parhaiten), the **plural partitive** and **plural genitive**, **comparatives and
+  superlatives** in every case, and **argumentative writing** phrases (mielestäni, toisaalta, yhteenvetona…). A wrong answer also shows the verb's type: how to
   spot it and how that type works in the tense you're practising.
 - **Mix, Choose or Type**: in Number practice, Which case?, KPT and Plural forms each question is either chosen from
   options or written, at random (Mix, the default). You can also pick Choose only or Type only.
@@ -92,7 +94,7 @@ with Quizlet-style mini games.
 - **Pronunciation**: 🔊 buttons read words aloud using your device's text-to-speech
   (install a Finnish voice for the best result).
 - **Backup**: export and import everything as JSON from Settings.
-- Starts with 2428 starter words in 56 categories, among them **No niin! 2** (the words from the textbook), **Vaikutelmaverbit** (näyttää, kuulostaa, tuntua… + -lta), one big **Daycare** category for daycare teachers
+- Starts with 2486 starter words in 58 categories, among them **No niin! 2** (the words from the textbook), **Vaikutelmaverbit** (näyttää, kuulostaa, tuntua… + -lta), one big **Daycare** category for daycare teachers
   (routines, instructions, praise, play, songs, meals, outdoors, safety, talking to parents, ECEC terms, child
   development, planning, support and inclusion), **Words learnt during internship** and **Module 2 Final Test**;
   everyday life (**Health & doctor**, **Food & cooking**, **Home & housing**, **Nature & weather**, **Getting around**,
