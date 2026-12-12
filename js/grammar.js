@@ -86,6 +86,37 @@
       },
     },
     {
+      id: 'perfekti', icon: '✅', level: 'A2–B1', title: 'Perfekti and pluskvamperfekti',
+      blurb: 'olen käynyt, olet nähnyt… and olin käynyt: "have done" and "had done".',
+      sections: [
+        { h: 'Perfekti: olla + -nut',
+          p: 'The perfekti is <b>olla in the present</b> (olen, olet, on, olemme, olette, ovat) + the <b>nut-participle</b> of the verb. The participle is <b>-nut / -nyt</b> for one person and <b>-neet</b> for many.',
+          table: [['', 'puhua', 'tulla'], ['minä', 'olen puhunut', 'olen tullut'], ['sinä', 'olet puhunut', 'olet tullut'], ['hän', 'on puhunut', 'on tullut'], ['me', 'olemme puhuneet', 'olemme tulleet'], ['te', 'olette puhuneet', 'olette tulleet'], ['he', 'ovat puhuneet', 'ovat tulleet']] },
+        { h: 'When to use the perfekti',
+          p: '<b>1. Experience, no exact time:</b> Olen käynyt Lapissa. Oletko koskaan syönyt poroa?<br><b>2. It started in the past and is still going on:</b> Olen asunut Suomessa kaksi vuotta (and I still live here). Olen opiskellut suomea vuodesta 2022.<br><b>3. The result matters now:</b> Olen hukannut avaimeni (so I can\'t get in). Hän on lähtenyt (he isn\'t here).<br><b>4. A time that isn\'t over:</b> tänään, tällä viikolla, tänä vuonna.<br>Words that often go with it: <b>jo, vielä (ei vielä), koskaan, ikinä, aina, juuri</b>.',
+          ex: [['Olen asunut Suomessa kaksi vuotta.', 'I have lived in Finland for two years.'], ['Oletko koskaan käynyt Lapissa?', 'Have you ever been to Lapland?'], ['Bussi on jo lähtenyt.', 'The bus has already left.']] },
+        { h: 'Perfekti or imperfekti?',
+          p: 'If the sentence says <b>when</b> it happened, and that time is over, use the <b>imperfekti</b>: <i>Eilen kävin kaupassa. Viime vuonna asuin Tampereella. Vuonna 2019 muutin Suomeen.</i><br>No finished time, or it still goes on → <b>perfekti</b>: <i>Olen käynyt kaupassa. Olen asunut täällä vuodesta 2019.</i>',
+          ex: [['Kävin Lapissa viime talvena.', 'I went to Lapland last winter. (imperfekti: a finished time)'], ['Olen käynyt Lapissa kolme kertaa.', 'I have been to Lapland three times. (perfekti: experience)']] },
+        { h: 'Pluskvamperfekti: olin + -nut',
+          p: 'The pluskvamperfekti is <b>olla in the imperfekti</b> (olin, olit, oli, olimme, olitte, olivat) + the nut-participle. It\'s "had done": something that happened <b>before another past event</b>. You often see it with <b>kun, koska, jo, ennen kuin</b> and when telling what someone said (Hän kertoi, että…).',
+          table: [['', 'syödä', 'lähteä'], ['minä', 'olin syönyt', 'olin lähtenyt'], ['sinä', 'olit syönyt', 'olit lähtenyt'], ['hän', 'oli syönyt', 'oli lähtenyt'], ['me', 'olimme syöneet', 'olimme lähteneet'], ['te', 'olitte syöneet', 'olitte lähteneet'], ['he', 'olivat syöneet', 'olivat lähteneet']],
+          ex: [['Kun tulin kotiin, lapset olivat jo syöneet.', 'When I got home, the children had already eaten.'], ['Juna oli lähtenyt, kun tulimme asemalle.', 'The train had left when we got to the station.']] },
+        { h: 'The negative and questions',
+          p: '<b>Perfekti:</b> en ole, et ole, ei ole, emme ole, ette ole, eivät ole + -nut / -neet: <i>En ole käynyt Lapissa. Emme ole syöneet vielä.</i><br><b>Pluskvamperfekti:</b> en ollut, et ollut, ei ollut + -nut; emme olleet, ette olleet, eivät olleet + -neet: <i>En ollut nähnyt lunta ennen.</i><br><b>Questions:</b> -ko / -kö goes on olla: <i>Oletko käynyt…? Olitteko nähneet…?</i> Short answers: Olen. / En ole.<br><b>Spoken Finnish:</b> oon käyny, ootsä nähny, en oo syöny.',
+          ex: [['En ole vielä päättänyt.', 'I haven\'t decided yet.'], ['Oletko nähnyt tämän elokuvan? – En ole.', 'Have you seen this film? – No, I haven\'t.']] },
+        { h: 'How to make the nut-participle',
+          table: [['type', 'infinitive', 'one (-nut)', 'many (-neet)'], ['1', 'puhua, lukea', 'puhunut, lukenut', 'puhuneet, lukeneet'], ['2', 'syödä, juoda', 'syönyt, juonut', 'syöneet, juoneet'], ['3', 'tulla, mennä, pestä', 'tullut, mennyt, pessyt', 'tulleet, menneet, pesseet'], ['4', 'haluta, tavata', 'halunnut, tavannut', 'halunneet, tavanneet'], ['5', 'tarvita', 'tarvinnut', 'tarvinneet'], ['6', 'vanheta', 'vanhennut', 'vanhenneet'], ['irregular', 'tehdä, nähdä, olla, tietää', 'tehnyt, nähnyt, ollut, tiennyt', 'tehneet, nähneet, olleet, tienneet']],
+          p: 'Front vowels (ä, ö, y) → -nyt; back vowels → -nut. Type 3: the consonant doubles (tul- → tullut). Types 4–6: -nnut.' },
+      ],
+      drills: {
+        'pf-perf': { name: 'Perfekti', icon: '✅', blurb: 'olen asunut · olet oppinut · ovat tehneet', task: 'Put the verb in the perfekti (olla + -nut)' },
+        'pf-plusq': { name: 'Pluskvamperfekti', icon: '⏮️', blurb: 'olin lukenut · oli lähtenyt · olivat syöneet', task: 'Put the verb in the pluskvamperfekti (olin + -nut)' },
+        'pf-neg': { name: 'Negative', icon: '🚫', blurb: 'en ole käynyt · eivät ole nähneet · en ollut nähnyt', task: 'The negative: en ole / en ollut + -nut' },
+        'pf-which': { name: 'Which tense?', icon: '🤔', blurb: 'kävin · olen käynyt · olin käynyt', task: 'Imperfekti, perfekti or pluskvamperfekti?' },
+      },
+    },
+    {
       id: 'transitive', icon: '🔁', level: 'A2–B1', title: 'Transitive and intransitive verbs',
       blurb: 'Avaan oven or Ovi aukeaa? Doing something to something, or it happening by itself.',
       sections: [
@@ -576,6 +607,80 @@
     ['essay-pick', 'Hän ei tule. ___ meidän pitää tehdä työ itse.', 'In other words', 'Toisin sanoen', ['Ennen kaikkea', 'Päinvastoin', 'Esimerkiksi'], 'Saying it another way: Toisin sanoen…', 'They\'re not coming. In other words, we have to do the work ourselves.'],
     ['essay-pick', '___ liikunta parantaa unta.', 'According to research', 'Tutkimusten mukaan', ['Mielestäni', 'Toisaalta', 'Lisäksi'], 'Referring to sources: Tutkimusten mukaan…', 'According to research, exercise improves sleep.'],
     ['essay-pick', '___ pidän tästä ideasta.', 'However', 'Kuitenkin', ['Ensinnäkin', 'Esimerkiksi', 'Yhteenvetona'], 'Contrast: kuitenkin (also silti).', 'However, I like this idea.', ['Silti']],
+    // pf-perf
+    ['pf-perf', 'Minä ___ Suomessa kaksi vuotta.', 'asua', 'olen asunut', ['olen asuneet', 'olen asunnut', 'on asunut'], 'I still live here → perfekti: olen + asunut.', 'I have lived in Finland for two years.'],
+    ['pf-perf', '___ sinä koskaan Lapissa?', 'käydä', 'Oletko käynyt', ['Oletko käyneet', 'Olenko käynyt', 'Oletko käynnyt'], 'Question: olet + -ko, then käynyt (one person).', 'Have you ever been to Lapland?'],
+    ['pf-perf', 'Hän ___ jo kotiin.', 'lähteä', 'on lähtenyt', ['ovat lähteneet', 'on lähteneet', 'on lähtinyt'], 'hän → on + lähtenyt (from lähte- + nyt).', 'They have already gone home.'],
+    ['pf-perf', 'Me ___ tämän elokuvan.', 'nähdä', 'olemme nähneet', ['olemme nähnyt', 'olemme näkeneet', 'ovat nähneet'], 'me → olemme + -neet (many). nähdä → nähneet.', 'We have seen this film.'],
+    ['pf-perf', 'He ___ paljon töitä tänään.', 'tehdä', 'ovat tehneet', ['ovat tehnyt', 'ovat tekeneet', 'olemme tehneet'], 'he → ovat + -neet. tehdä → tehneet.', 'They have done a lot of work today.'],
+    ['pf-perf', 'Minä ___ tämän kirjan kolme kertaa.', 'lukea', 'olen lukenut', ['olen lukeneet', 'olen luenut', 'on lukenut'], 'minä → olen + lukenut (strong k).', 'I have read this book three times.'],
+    ['pf-perf', 'Sinä ___ paljon.', 'oppia', 'olet oppinut', ['olet oppineet', 'olet opinut', 'olen oppinut'], 'sinä → olet + oppinut (strong pp).', 'You have learnt a lot.'],
+    ['pf-perf', 'Te ___ hyvin.', 'pärjätä', 'olette pärjänneet', ['olette pärjännyt', 'olette pärjäneet', 'ovat pärjänneet'], 'te → olette + -neet. Type 4: -nneet.', 'You have done well.'],
+    ['pf-perf', 'Hän ___ suomea viisi vuotta.', 'opiskella', 'on opiskellut', ['on opiskelnut', 'on opiskelleet', 'ovat opiskelleet'], 'Type 3: the l doubles: opiskellut.', 'They have studied Finnish for five years.'],
+    ['pf-perf', 'Me ___ jo.', 'syödä', 'olemme syöneet', ['olemme syönyt', 'olemme syödneet', 'ovat syöneet'], 'me → olemme + syöneet.', 'We have already eaten.'],
+    ['pf-perf', 'Minä ___ tänään kaksi kuppia kahvia.', 'juoda', 'olen juonut', ['olen juoneet', 'olen juonnut', 'olen joinut'], 'juoda → juonut (back vowels: -nut).', 'I have drunk two cups of coffee today.'],
+    ['pf-perf', 'Hinnat ___ paljon.', 'nousta', 'ovat nousseet', ['ovat noussut', 'ovat nousneet', 'on noussut'], 'Type 3, -sta: the s doubles: noussut, nousseet.', 'Prices have gone up a lot.'],
+    ['pf-perf', 'Minä ___ aina matkustaa Japaniin.', 'haluta', 'olen halunnut', ['olen halunneet', 'olen haluanut', 'olen halunut'], 'Type 4: halu + nnut.', 'I have always wanted to travel to Japan.'],
+    ['pf-perf', 'Hän ___ apua koko viikon.', 'tarvita', 'on tarvinnut', ['on tarvitsenut', 'on tarvinneet', 'on tarvitnut'], 'Type 5: tarvi + nnut.', 'They have needed help all week.'],
+    ['pf-perf', 'Sää ___ kylmäksi.', 'muuttua', 'on muuttunut', ['on muuttuneet', 'on muutunut', 'ovat muuttunut'], 'Type 1: muuttu + nut (strong tt).', 'The weather has turned cold.'],
+    ['pf-perf', 'Lapset ___ paljon.', 'kasvaa', 'ovat kasvaneet', ['ovat kasvanut', 'on kasvaneet', 'ovat kasvaneita'], 'he → ovat + -neet.', 'The children have grown a lot.'],
+    ['pf-perf', 'Minä ___ hänet ennenkin.', 'tavata', 'olen tavannut', ['olen tapannut', 'olen tavanut', 'olen tavanneet'], 'Type 4: the -nut form is weak like the infinitive: tavannut.', 'I have met them before.'],
+    ['pf-perf', '___ te jo?', 'päättää', 'Oletteko päättäneet', ['Oletteko päättänyt', 'Oletko päättäneet', 'Oletteko päätäneet'], 'te → olette + -ko, then -neet.', 'Have you decided yet?'],
+    ['pf-perf', 'Minä ___ tänä vuonna paljon.', 'matkustaa', 'olen matkustanut', ['olen matkustaneet', 'olen matkustannut', 'olen matkustinut'], 'tänä vuonna (not over) → perfekti. matkusta + nut.', 'I have travelled a lot this year.'],
+    ['pf-perf', 'Kuka ___ ikkunan?', 'avata', 'on avannut', ['on avanut', 'ovat avanneet', 'on avaanut'], 'kuka → on + avannut (type 4: -nnut).', 'Who has opened the window?'],
+    ['pf-perf', 'Hän ___ juuri kotiin.', 'tulla', 'on tullut', ['on tulnut', 'on tulleet', 'on tulenut'], 'Type 3: tullut.', 'They have just come home.'],
+    ['pf-perf', 'Me ___ täällä ennenkin.', 'olla', 'olemme olleet', ['olemme ollut', 'olemme olneet', 'ovat olleet'], 'olla → ollut, olleet.', 'We have been here before.'],
+    // pf-plusq
+    ['pf-plusq', 'Kun tulin kotiin, lapset ___ jo.', 'syödä', 'olivat syöneet', ['olivat syönyt', 'olimme syöneet', 'oli syöneet'], 'Before another past event → olivat + syöneet.', 'When I got home, the children had already eaten.'],
+    ['pf-plusq', 'Juna ___ jo, kun tulimme asemalle.', 'lähteä', 'oli lähtenyt', ['oli lähteneet', 'olivat lähtenyt', 'oli lähtinyt'], 'juna → oli + lähtenyt.', 'The train had already left when we got to the station.'],
+    ['pf-plusq', 'En tiennyt, että hän ___ Suomeen.', 'muuttaa', 'oli muuttanut', ['oli muuttaneet', 'oli muutanut', 'olivat muuttanut'], 'Earlier than "en tiennyt" → oli + muuttanut.', 'I didn\'t know that they had moved to Finland.'],
+    ['pf-plusq', 'Minä ___ kirjan ennen elokuvaa.', 'lukea', 'olin lukenut', ['olin lukeneet', 'olin luenut', 'oli lukenut'], 'minä → olin + lukenut.', 'I had read the book before the film.'],
+    ['pf-plusq', 'Hän kertoi, että hän ___ Pariisissa.', 'käydä', 'oli käynyt', ['oli käyneet', 'oli käynnyt', 'olin käynyt'], 'Reporting what someone said → oli + käynyt.', 'They said that they had been to Paris.'],
+    ['pf-plusq', 'Kun soitin, he ___ jo nukkumaan.', 'mennä', 'olivat menneet', ['olivat mennyt', 'oli menneet', 'olivat meneet'], 'he → olivat + menneet (type 3: nn).', 'When I called, they had already gone to bed.'],
+    ['pf-plusq', 'Me ___ puoli tuntia, kun bussi vihdoin tuli.', 'odottaa', 'olimme odottaneet', ['olimme odottanut', 'olimme odotaneet', 'olivat odottaneet'], 'me → olimme + odottaneet.', 'We had waited half an hour when the bus finally came.'],
+    ['pf-plusq', 'Unohdin, mitä sinä ___.', 'sanoa', 'olit sanonut', ['olit sanoneet', 'olit sanonnut', 'olin sanonut'], 'sinä → olit + sanonut.', 'I forgot what you had said.'],
+    ['pf-plusq', 'Hän oli väsynyt, koska hän ___ huonosti.', 'nukkua', 'oli nukkunut', ['oli nukkuneet', 'oli nukunut', 'olivat nukkunut'], 'The sleeping came first → oli + nukkunut (strong kk).', 'They were tired because they had slept badly.'],
+    ['pf-plusq', 'Kun saavuin, kokous ___ jo.', 'alkaa', 'oli alkanut', ['oli alkaneet', 'oli alkannut', 'olivat alkanut'], 'kokous → oli + alkanut.', 'When I arrived, the meeting had already started.'],
+    ['pf-plusq', 'Te ___ kaiken ennen kuin tulimme.', 'siivota', 'olitte siivonneet', ['olitte siivonnut', 'olitte siivoneet', 'olivat siivonneet'], 'te → olitte + -nneet (type 4).', 'You had cleaned everything before we came.'],
+    ['pf-plusq', 'En tiennyt, että sinä ___ uuden työn.', 'saada', 'olit saanut', ['olit saaneet', 'olit sainut', 'olin saanut'], 'sinä → olit + saanut.', 'I didn\'t know you had got a new job.'],
+    ['pf-plusq', 'Hän ___ suomea ennen kuin muutti tänne.', 'opiskella', 'oli opiskellut', ['oli opiskelleet', 'oli opiskelnut', 'olivat opiskellut'], 'Before he moved → oli + opiskellut.', 'They had studied Finnish before they moved here.'],
+    ['pf-plusq', 'Me ___ ostokset, joten lähdimme kotiin.', 'tehdä', 'olimme tehneet', ['olimme tehnyt', 'olimme tekeneet', 'olivat tehneet'], 'me → olimme + tehneet.', 'We had done the shopping, so we went home.'],
+    ['pf-plusq', 'Sade ___, kun lähdimme ulos.', 'loppua', 'oli loppunut', ['oli loppuneet', 'oli lopunut', 'olivat loppunut'], 'sade → oli + loppunut.', 'The rain had stopped when we went out.'],
+    ['pf-plusq', 'He ___ talon jo ennen kuin lapset syntyivät.', 'ostaa', 'olivat ostaneet', ['olivat ostanut', 'oli ostaneet', 'olivat ostannut'], 'he → olivat + ostaneet.', 'They had bought the house before the children were born.'],
+    // pf-neg
+    ['pf-neg', 'Minä ___ koskaan Lapissa.', 'käydä', 'en ole käynyt', ['en ole käyneet', 'en olen käynyt', 'ei ole käynyt'], 'en ole + käynyt (olla stays in its basic stem after en).', 'I have never been to Lapland.'],
+    ['pf-neg', 'Me ___ vielä.', 'syödä', 'emme ole syöneet', ['emme ole syönyt', 'emme olemme syöneet', 'eivät ole syöneet'], 'emme ole + -neet (many).', 'We haven\'t eaten yet.'],
+    ['pf-neg', 'Hän ___ vielä.', 'tulla', 'ei ole tullut', ['ei ole tulleet', 'ei on tullut', 'en ole tullut'], 'ei ole + tullut.', 'They haven\'t come yet.'],
+    ['pf-neg', 'He ___ tätä elokuvaa.', 'nähdä', 'eivät ole nähneet', ['eivät ole nähnyt', 'eivät ovat nähneet', 'emme ole nähneet'], 'eivät ole + nähneet.', 'They haven\'t seen this film.'],
+    ['pf-neg', 'Sinä ___ vielä läksyjä.', 'tehdä', 'et ole tehnyt', ['et ole tehneet', 'et olet tehnyt', 'en ole tehnyt'], 'et ole + tehnyt.', 'You haven\'t done your homework yet.'],
+    ['pf-neg', 'Kun tulin kotiin, kukaan ___ vielä.', 'syödä', 'ei ollut syönyt', ['ei ollut syöneet', 'eivät ollut syönyt', 'ei olla syönyt'], 'Before another past event → ei ollut + syönyt.', 'When I got home, nobody had eaten yet.'],
+    ['pf-neg', 'Minä ___ koskaan lunta ennen kuin muutin Suomeen.', 'nähdä', 'en ollut nähnyt', ['en ollut nähneet', 'ei ollut nähnyt', 'en olin nähnyt'], 'Before I moved → en ollut + nähnyt.', 'I had never seen snow before I moved to Finland.'],
+    ['pf-neg', 'He ___ vielä, kun soitin.', 'lähteä', 'eivät olleet lähteneet', ['eivät ollut lähteneet', 'eivät olleet lähtenyt', 'emme olleet lähteneet'], 'eivät olleet + lähteneet (both plural).', 'They hadn\'t left yet when I called.'],
+    ['pf-neg', 'Me ___ ennen.', 'tavata', 'emme ole tavanneet', ['emme ole tavannut', 'emme ole tapanneet', 'eivät ole tavanneet'], 'emme ole + tavanneet.', 'We haven\'t met before.'],
+    ['pf-neg', 'Minä ___ vielä.', 'päättää', 'en ole päättänyt', ['en ole päättäneet', 'en ole päätänyt', 'en olen päättänyt'], 'en ole + päättänyt.', 'I haven\'t decided yet.'],
+    ['pf-neg', 'Hän ___ ikinä.', 'lentää', 'ei ole lentänyt', ['ei ole lentäneet', 'ei ole lennyt', 'ei ole lentännyt'], 'ei ole + lentänyt.', 'They have never flown.'],
+    ['pf-neg', 'Te ___ vielä sähköpostiin.', 'vastata', 'ette ole vastanneet', ['ette ole vastannut', 'ette ole vastaneet', 'ette olette vastanneet'], 'ette ole + vastanneet (type 4: -nneet).', 'You haven\'t answered the email yet.'],
+    ['pf-neg', 'Minä ___ koskaan sairaalassa.', 'olla', 'en ole ollut', ['en ole olleet', 'en ole olnut', 'en ollut olla'], 'en ole + ollut.', 'I have never been in hospital.'],
+    ['pf-neg', 'Hän ___ vielä, kun tulin.', 'herätä', 'ei ollut herännyt', ['ei ollut heränneet', 'ei ollut heränyt', 'eivät ollut herännyt'], 'Before I came → ei ollut + herännyt (type 4: -nnyt).', 'They hadn\'t woken up yet when I came.'],
+    ['pf-neg', 'Me ___ vielä laskua.', 'maksaa', 'emme ole maksaneet', ['emme ole maksanut', 'emme ole maksoneet', 'eivät ole maksaneet'], 'emme ole + maksaneet.', 'We haven\'t paid the bill yet.'],
+    ['pf-neg', 'Sinä ___ minulle koko viikkoon.', 'soittaa', 'et ole soittanut', ['et ole soittaneet', 'et ole soitanut', 'en ole soittanut'], 'et ole + soittanut (strong tt).', 'You haven\'t called me all week.'],
+    // pf-which
+    ['pf-which', 'Eilen minä ___ elokuvissa.', 'käydä', 'kävin', ['olen käynyt', 'olin käynyt', 'käyn'], 'eilen = a finished time → imperfekti.', 'Yesterday I went to the cinema.'],
+    ['pf-which', 'Asun Helsingissä. Minä ___ täällä jo viisi vuotta.', 'asua', 'olen asunut', ['asuin', 'olin asunut', 'asua'], 'Started in the past and still going on → perfekti.', 'I live in Helsinki. I have lived here for five years.'],
+    ['pf-which', 'Kun tulin kotiin, lapset ___ jo.', 'nukahtaa', 'olivat nukahtaneet', ['nukahtivat', 'ovat nukahtaneet', 'nukahtavat'], 'Before another past event (kun tulin) → pluskvamperfekti.', 'When I got home, the children had already fallen asleep.'],
+    ['pf-which', 'Viime vuonna me ___ Espanjassa.', 'käydä', 'kävimme', ['olemme käyneet', 'olimme käyneet', 'käymme'], 'viime vuonna = a finished time → imperfekti.', 'Last year we went to Spain.'],
+    ['pf-which', '___ sinä koskaan Japanissa?', 'käydä', 'Oletko käynyt', ['Kävitkö', 'Olitko käynyt', 'Käytkö'], 'koskaan, experience → perfekti.', 'Have you ever been to Japan?'],
+    ['pf-which', 'Hän ___ Suomeen vuonna 2019.', 'muuttaa', 'muutti', ['on muuttanut', 'oli muuttanut', 'muuttaa'], 'vuonna 2019 = a finished time → imperfekti.', 'They moved to Finland in 2019.'],
+    ['pf-which', 'Olen väsynyt. Minä ___ huonosti viime yönä.', 'nukkua', 'nukuin', ['olen nukkunut', 'olin nukkunut', 'nukun'], 'viime yönä = a finished time → imperfekti.', 'I\'m tired. I slept badly last night.'],
+    ['pf-which', 'Kun pääsin asemalle, juna ___ jo.', 'lähteä', 'oli lähtenyt', ['lähti', 'on lähtenyt', 'lähtee'], 'The train left before I got there → pluskvamperfekti.', 'When I got to the station, the train had already left.'],
+    ['pf-which', 'Viime kesänä me ___ järvessä joka päivä.', 'uida', 'uimme', ['olemme uineet', 'olimme uineet', 'uida'], 'viime kesänä → imperfekti.', 'Last summer we swam in the lake every day.'],
+    ['pf-which', 'Vuonna 2010 minä ___ Tampereella.', 'asua', 'asuin', ['olen asunut', 'olin asunut', 'asun'], 'vuonna 2010 → imperfekti.', 'In 2010 I lived in Tampere.'],
+    ['pf-which', 'Hän ___ täällä jo kaksi tuntia, ja odottaa yhä.', 'odottaa', 'on odottanut', ['odotti', 'oli odottanut', 'odottaa'], 'Still going on (odottaa yhä) → perfekti.', 'They have been waiting here for two hours and are still waiting.'],
+    ['pf-which', 'Kun äiti tuli kotiin, lapset ___ huoneensa jo aamulla.', 'siivota', 'olivat siivonneet', ['siivosivat', 'ovat siivonneet', 'siivoavat'], 'Earlier than when mum came home → pluskvamperfekti.', 'When mum came home, the children had tidied their rooms already in the morning.'],
+    ['pf-which', 'Eilen hän ___ minulle.', 'soittaa', 'soitti', ['on soittanut', 'oli soittanut', 'soittaa'], 'eilen → imperfekti.', 'Yesterday they called me.'],
+    ['pf-which', 'Ennen kuin muutin Suomeen, en ___ koskaan lunta.', 'nähdä', 'ollut nähnyt', ['ole nähnyt', 'nähnyt', 'nähdä'], 'Before another past event → pluskvamperfekti: en ollut nähnyt.', 'Before I moved to Finland, I had never seen snow.'],
+    ['pf-which', 'Minä ___ suomea vuodesta 2022.', 'opiskella', 'olen opiskellut', ['opiskelin', 'olin opiskellut', 'opiskella'], 'vuodesta 2022 = since 2022, still going on → perfekti.', 'I have studied Finnish since 2022.'],
+    ['pf-which', 'Viime viikolla minä ___ uuden puhelimen.', 'ostaa', 'ostin', ['olen ostanut', 'olin ostanut', 'ostan'], 'viime viikolla → imperfekti.', 'Last week I bought a new phone.'],
   ];
 
   // The verb type of a basic form, from its ending.
@@ -621,11 +726,23 @@
     5: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 5: -nnut: tarvinnut, valinnut.',
     6: 'en, et, ei + -nut / -nyt; emme, ette, eivät + -neet. Type 6: -nnut: vanhennut, lämmennyt.',
   };
+  const PERF = {
+    1: 'olen / olin + -nut. Type 1: stem + nut, strong grade: puhunut, lukenut, oppinut, odottanut (-neet for many). tietää → tiennyt.',
+    2: 'olen / olin + -nut. Type 2: stem + nut: syönyt, juonut, saanut, käynyt. tehdä → tehnyt, nähdä → nähnyt.',
+    3: 'olen / olin + -nut. Type 3: from the infinitive, the consonant doubles: tullut, mennyt, pessyt, noussut, opiskellut. olla → ollut.',
+    4: 'olen / olin + -nut. Type 4: -nnut from the infinitive (weak grade): halunnut, tavannut, avannut, siivonnut.',
+    5: 'olen / olin + -nut. Type 5: -nnut: tarvinnut, valinnut.',
+    6: 'olen / olin + -nut. Type 6: -nnut: vanhennut, lämmennyt.',
+  };
+  const TENSES = 'Imperfekti: a finished time (eilen, viime vuonna, vuonna 2019). Perfekti (olen + -nut): experience, still going on, the result matters now, jo / koskaan / vielä. Pluskvamperfekti (olin + -nut): before another past event.';
   /** What a wrong answer shows: the verb's type and how that type works in this tense. */
   function summary(drill, verb) {
     const n = typeOf(verb);
-    const rule = drill === 'imp-pos' ? PAST : drill === 'imp-neg' ? NEG : PRESENT;
-    const head = (verb === 'olla' ? 'olla: type 3, irregular' : verb + ': type ' + n) + (drill === 'imp-pos' ? ' · past tense' : drill === 'imp-neg' ? ' · negative past' : '');
+    const rule = drill === 'imp-pos' ? PAST : drill === 'imp-neg' ? NEG : /^pf-/.test(drill) ? PERF : PRESENT;
+    const head = (verb === 'olla' ? 'olla: type 3, irregular' : verb + ': type ' + n) + (drill === 'imp-pos' ? ' · past tense' : drill === 'imp-neg' ? ' · negative past' : /^pf-/.test(drill) ? ' · -nut form' : '');
+    if (drill === 'pf-which') {
+      return { title: 'Which tense?', spot: 'Look for time words: eilen, viime vuonna, vuonna 2019 → imperfekti. koskaan, jo, vielä, vuodesta…, still going on → perfekti. Before another past event (kun…, ennen kuin…) → pluskvamperfekti.', rule: TENSES };
+    }
     return { title: head, spot: SPOT[n], rule: rule[n] };
   }
 
@@ -654,7 +771,7 @@
     for (const [set2, sentence, base, answer, wrong, note, en, accept] of ITEMS) {
       if (!drills.includes(set2)) continue;
       const d = SETS[set2];
-      const verbDrill = /^(vt|imp)-/.test(set2);
+      const verbDrill = /^(vt|imp|pf)-/.test(set2);
       out.push({ kind: set2, shown: base, task: d.task || (set2 === 'imp-neg' ? 'The negative past: -nut / -nyt or -neet' : set2 === 'imp-pos' ? 'Put the verb in the past tense' : 'Put the verb in the present tense'),
         context: sentence, answer, accept: accept || [], wrong, note, en, strict: set2 !== 'essay-pick', summary: verbDrill ? summary(set2, base) : d.tip });
     }
