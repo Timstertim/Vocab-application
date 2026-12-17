@@ -113,8 +113,9 @@
     C('Conjunctions', '#5a6fb0'),
     C('Renting & buying a home', '#b0703a'),
     C('Essay phrases', '#8a4fa0'),
+    C('Joulukuun sanat', '#c0392b'),
   ];
-  const VERSION = 32;
+  const VERSION = 33;
   // Since version 17 the daycare categories are one category, Daycare. The word lists below still name
   // the old ones; their words simply end up in Daycare.
   const MERGED_INTO_DAYCARE = ['Daycare: play', 'Daycare: safety', 'Daycare: instructions', 'Daycare: praise',
@@ -3134,8 +3135,40 @@
   ];
   const ALSO_IN_V32 = Object.assign(Object.fromEntries(['neliö', 'sähkösopimus', 'vuokra', 'vuokralainen', 'vuokranantaja', 'vuokrasopimus', 'irtisanoa', 'takuuvuokra', 'taloyhtiö', 'isännöitsijä', 'huoltoyhtiö', 'laina', 'korko', 'kotivakuutus', 'muuttoilmoitus', 'yksiö', 'kaksio', 'kerrostalo', 'rivitalo', 'omakotitalo', 'asumistuki', 'asunto', 'muutto', 'määräaikainen', 'naapuri', 'parveke', 'pyykkitupa'].map((w) => [w, ['Renting & buying a home']])), Object.fromEntries(['mielestäni', 'samaa mieltä', 'eri mieltä', 'toisaalta', 'lisäksi', 'ensinnäkin', 'lopuksi', 'esimerkiksi', 'kuitenkin', 'siksi', 'mielipide', 'perustella', 'koska', 'vaikka', 'siitä huolimatta, että', 'sen sijaan, että', 'minusta tuntuu', 'kun taas', 'nimittäin', 'siis'].map((w) => [w, ['Essay phrases']])));
 
+  // Added in version 33: Joulukuun sanat (work values from class).
+  const v33 = [
+    ['työ- ja perhe-elämän yhteensovittaminen', 'combining work and family life, work–life balance', 'phrase', 'yhteen (together) + sovittaa (to fit) → yhteensovittaminen = fitting together. työ- ja perhe-elämä = työelämä ja perhe-elämä.', [['Työ- ja perhe-elämän yhteensovittaminen on joskus vaikeaa.', 'Combining work and family life is sometimes hard.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['mahdollisuus', 'possibility, opportunity, chance', 'noun', 'Stem: mahdollisuuden, mahdollisuutta. mahdollinen = possible. Onko mahdollisuus…? = Is it possible to…?', [['Minulla on mahdollisuus opiskella työn ohessa.', 'I have the opportunity to study alongside work.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['verkostoitumismahdollisuus', 'networking opportunity', 'noun', 'verkostoituminen (networking) + mahdollisuus. Often plural: verkostoitumismahdollisuudet.', [['Messut tarjoavat hyvän verkostoitumismahdollisuuden.', 'The fair offers a good networking opportunity.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['verkostoitua', 'to network', 'verb', 'Type 1 · minä verkostoidun · hän verkostoitui (past) (t → d). verkosto = network.', [['Kurssilla voi verkostoitua muiden alan ihmisten kanssa.', 'On the course you can network with other people in the field.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['nöyryys', 'humility', 'noun', 'Stem: nöyryyden, nöyryyttä. nöyrä = humble.', [['Nöyryys on hyvä ominaisuus työelämässä.', 'Humility is a good quality in working life.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['nöyrä', 'humble', 'adjective', 'Stem: nöyrän, nöyrää. nöyryys = humility.', [['Hän on lahjakas mutta nöyrä.', 'They are talented but humble.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['kunnioitus', 'respect', 'noun', 'Stem: kunnioituksen, kunnioitusta. kunnioittaa = to respect. molemminpuolinen kunnioitus = mutual respect.', [['Työpaikalla tärkeintä on kunnioitus.', 'At work the most important thing is respect.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['kunnioittaa', 'to respect', 'verb', 'Type 1 · minä kunnioitan · hän kunnioitti (past) (tt → t). + partitive: kunnioittaa toisia.', [['Kunnioitamme toistemme mielipiteitä.', 'We respect each other\'s opinions.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['riippumattomuus', 'independence', 'noun', 'Stem: riippumattomuuden. riippumaton = independent (riippua = to depend on, -maton = without). Also: itsenäisyys.', [['Arvostan työssä riippumattomuutta.', 'I value independence at work.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['kauneus', 'beauty', 'noun', 'Stem: kauneuden, kauneutta. From kaunis. kauneus ja esteettisyys = beauty and aesthetics.', [['Luonnon kauneus on minulle tärkeää.', 'The beauty of nature is important to me.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['esteettisyys', 'aesthetics, aesthetic quality', 'noun', 'Stem: esteettisyyden. esteettinen = aesthetic.', [['Työpaikan esteettisyys vaikuttaa viihtymiseen.', 'The look of the workplace affects how comfortable people feel.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['oikeudenmukaisuus', 'fairness, justice', 'noun', 'Stem: oikeudenmukaisuuden. oikeudenmukainen = fair, just (oikeus = right, justice + mukainen = in line with).', [['Oikeudenmukaisuus on minulle tärkeä arvo.', 'Fairness is an important value for me.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['oikeudenmukainen', 'fair, just', 'adjective', 'Stem: oikeudenmukaisen, oikeudenmukaista. Opposite: epäoikeudenmukainen = unfair.', [['Esimies on oikeudenmukainen kaikille.', 'The manager is fair to everyone.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['toisten auttaminen', 'helping others', 'phrase', 'toisten = of others (plural genitive of toinen); auttaminen = helping (from auttaa).', [['Toisten auttaminen tuo minulle iloa.', 'Helping others brings me joy.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['tehokkuus', 'efficiency', 'noun', 'Stem: tehokkuuden. tehokas = efficient (teho = power, effect).', [['Uusi järjestelmä parantaa tehokkuutta.', 'The new system improves efficiency.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['tehokas', 'efficient, effective', 'adjective', 'Stem: tehokkaan, tehokasta (k → kk).', [['Hän on nopea ja tehokas työntekijä.', 'They are a fast and efficient worker.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['työväline', 'tool, work equipment', 'noun', 'työ + väline (tool, instrument). Usually plural: työvälineet. Stem: työvälineen, työvälinettä.', [['Työnantaja hankkii työvälineet.', 'The employer provides the work equipment.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['ura', 'career', 'noun', 'Stem: uran, uraa. tehdä uraa = build a career; urakehitys = career development.', [['Hän teki pitkän uran opettajana.', 'They had a long career as a teacher.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['uralla eteneminen', 'career advancement, progressing in your career', 'phrase', 'ura (career) + edetä (to advance) → eteneminen. edetä urallaan = to advance in your career.', [['Uralla eteneminen vaatii joskus lisäkoulutusta.', 'Advancing in your career sometimes needs further training.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['esimies', 'boss, supervisor, manager', 'noun', 'Stem: esimiehen, esimiestä; plural esimiehet. Nowadays often esihenkilö (gender-neutral). Spoken: pomo.', [['Esimies antoi minulle palautetta.', 'My manager gave me feedback.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['arvostus', 'appreciation, respect, esteem', 'noun', 'Stem: arvostuksen, arvostusta. arvostaa = to appreciate, value. esimiehen arvostus = the manager\'s appreciation.', [['Saan esimieheltäni arvostusta ja kannustusta.', 'I get appreciation and encouragement from my manager.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['arvostaa', 'to appreciate, to value', 'verb', 'Type 1 · minä arvostan · hän arvosti (past). + partitive: Arvostan apuasi.', [['Arvostan sinun apuasi.', 'I appreciate your help.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['kannustus', 'encouragement', 'noun', 'Stem: kannustuksen, kannustusta. kannustaa = to encourage.', [['Kannustus auttaa jaksamaan.', 'Encouragement helps you keep going.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['kannustaa', 'to encourage', 'verb', 'Type 1 · minä kannustan · hän kannusti (past). + partitive: kannustaa lasta.', [['Opettaja kannustaa oppilaita kysymään.', 'The teacher encourages the pupils to ask.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['haaste', 'challenge', 'noun', 'Stem: haasteen, haastetta. Plural: haasteet. haastava = challenging.', [['Uusi työ on mukava haaste.', 'The new job is a nice challenge.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['luontoisetu', 'fringe benefit, benefit in kind', 'noun', 'Stem: luontoisedun, luontoisetua (t → d). Plural: luontoisedut. E.g. lounasetu (lunch), puhelinetu (phone), autoetu (car).', [['Puhelin on minulle luontoisetu.', 'My phone is a fringe benefit.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['merkityksellisyys', 'meaningfulness', 'noun', 'Stem: merkityksellisyyden. merkityksellinen = meaningful (merkitys = meaning). työn merkityksellisyys = meaningful work.', [['Työn merkityksellisyys on minulle tärkeintä.', 'Meaningful work is the most important thing for me.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+    ['merkityksellinen', 'meaningful', 'adjective', 'Stem: merkityksellisen, merkityksellistä.', [['Työ lasten kanssa on merkityksellistä.', 'Working with children is meaningful.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
+  ];
+
   // Daycare sub-categories also belong to Daycare, and every verb also to Verbs.
-  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32).map((r) => {
+  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33).map((r) => {
     let cats = [].concat(r[5]);
     if (/^Daycare|^Talking to parents$|^ECEC terms$|^Child development$|^Planning & documentation$|^Support & inclusion$|^Words learnt during internship$/.test(cats[0]) && cats[0] !== 'Daycare') cats.push('Daycare');
     if (r[2] === 'verb' && !/^Spoken Finnish$|^Slang$/.test(cats[0])) cats.push('Verbs');
@@ -3145,7 +3178,7 @@
   const L = root.VocabLevels || (typeof require === 'function' ? require('./levels.js') : null);
   const now = Date.now();
   // The version each tagged word was added in (v4 onwards).
-  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32].flatMap((list, n) => list.map(() => n + 4));
+  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33].flatMap((list, n) => list.map(() => n + 4));
   const rows = raw.map((r) => r.concat(1)).concat(v2.map((r) => r.concat(2)), v3.map((r) => r.concat(3)), tagged.map((r, i) => r.concat(since[i])));
   const words = rows.map((r, i) => ({
     id: 'w-starter-' + i,
