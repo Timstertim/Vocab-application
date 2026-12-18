@@ -115,7 +115,7 @@
     C('Essay phrases', '#8a4fa0'),
     C('Joulukuun sanat', '#c0392b'),
   ];
-  const VERSION = 33;
+  const VERSION = 34;
   // Since version 17 the daycare categories are one category, Daycare. The word lists below still name
   // the old ones; their words simply end up in Daycare.
   const MERGED_INTO_DAYCARE = ['Daycare: play', 'Daycare: safety', 'Daycare: instructions', 'Daycare: praise',
@@ -3167,8 +3167,26 @@
     ['merkityksellinen', 'meaningful', 'adjective', 'Stem: merkityksellisen, merkityksellistä.', [['Työ lasten kanssa on merkityksellistä.', 'Working with children is meaningful.']], ['Joulukuun sanat', 'No niin! 2', 'Working life']],
   ];
 
+  // Added in version 34: environment word-cloud definitions (No niin! 2).
+  const v34 = [
+    ['kestää päivänvaloa', 'to bear the light of day; to have nothing to hide', 'phrase', 'Literally "to withstand daylight": something that can be made public with no shameful secrets. Often negative: Asia ei kestä päivänvaloa = It won\'t stand up to scrutiny / it\'s shady.', [['Poliitikon pitää kestää päivänvaloa.', 'A politician must be able to bear the light of day.']], ['Environment', 'No niin! 2']],
+    ['luonnonvara', 'natural resource', 'noun', 'luonto (nature) + vara (reserve). Usually plural: luonnonvarat. Stem: luonnonvaran. luonnonvaroja haaskaamaton = not wasting natural resources.', [['Meidän pitää säästää luonnonvaroja.', 'We must save natural resources.']], ['Environment', 'No niin! 2']],
+    ['kasvihuonekaasu', 'greenhouse gas', 'noun', 'kasvihuone (greenhouse) + kaasu (gas). Usually plural: kasvihuonekaasut. kasvihuonekaasupäästöt = greenhouse gas emissions.', [['Liikenne tuottaa paljon kasvihuonekaasuja.', 'Traffic produces a lot of greenhouse gases.']], ['Environment', 'No niin! 2']],
+    ['kulutus', 'consumption', 'noun', 'Stem: kulutuksen, kulutusta. kuluttaa = to consume, use up; kuluttaja = consumer.', [['Meidän pitäisi vähentää kulutusta.', 'We should reduce consumption.']], ['Environment', 'No niin! 2']],
+    ['kuluttaja', 'consumer', 'noun', 'Stem: kuluttajan, kuluttajaa. kuluttaa = to consume.', [['Lähiruoka tuotetaan lähellä kuluttajaa.', 'Local food is produced close to the consumer.']], ['Environment', 'No niin! 2']],
+    ['uusiutuva', 'renewable', 'adjective', 'Stem: uusiutuvan, uusiutuvaa. uusiutua = to renew itself. uusiutuvat energialähteet = renewable energy sources; opposite: uusiutumaton.', [['Tuulivoima on uusiutuvaa energiaa.', 'Wind power is renewable energy.']], ['Environment', 'No niin! 2']],
+    ['energialähde', 'energy source', 'noun', 'energia + lähde (source, spring). Stem: energialähteen, energialähdettä (d → t). Plural: energialähteet.', [['Aurinko on tärkeä energialähde.', 'The sun is an important energy source.']], ['Environment', 'No niin! 2']],
+    ['muovijäte', 'plastic waste', 'noun', 'muovi (plastic) + jäte (waste). Stem: muovijätteen, muovijätettä. Goes to muovinkeräys.', [['Muovijäte lajitellaan omaan astiaan.', 'Plastic waste is sorted into its own bin.']], ['Environment', 'No niin! 2']],
+    ['energiajäte', 'energy waste (burnable waste)', 'noun', 'Waste that is burned for energy, e.g. dirty packaging. Stem: energiajätteen, energiajätettä. Older name: sekajäte (mixed waste).', [['Likainen paperi kuuluu energiajätteeseen.', 'Dirty paper belongs in the energy waste.']], ['Environment', 'No niin! 2']],
+    ['elintarvike', 'foodstuff, food product', 'noun', 'Formal word for food products. Stem: elintarvikkeen, elintarviketta (k → kk). Plural: elintarvikkeet.', [['Kauppa myy elintarvikkeita.', 'The shop sells food products.']], ['Environment', 'No niin! 2']],
+    ['vahingoittaa', 'to damage, to harm', 'verb', 'Type 1 · minä vahingoitan · hän vahingoitti (past) (tt → t). + partitive. vahinko = damage; vahingoittava = harmful.', [['Muovi vahingoittaa luontoa.', 'Plastic harms nature.']], ['Environment', 'No niin! 2']],
+    ['rasitus', 'strain, burden, load', 'noun', 'Stem: rasituksen, rasitusta. rasittaa = to strain, to burden. ympäristön rasitus = strain on the environment.', [['Lentäminen on suuri rasitus ympäristölle.', 'Flying is a big strain on the environment.']], ['Environment', 'No niin! 2']],
+    ['intohimoisesti', 'passionately', 'adverb', 'From intohimo (passion) → intohimoinen (passionate) → intohimoisesti.', [['Hän noudattaa intohimoisesti vihreitä elämäntapoja.', 'They passionately follow green lifestyles.']], ['Environment', 'No niin! 2']],
+  ];
+  const ALSO_IN_V34 = { biojäte: ['Environment', 'No niin! 2'], kierrätys: ['Environment', 'No niin! 2'] };
+
   // Daycare sub-categories also belong to Daycare, and every verb also to Verbs.
-  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33).map((r) => {
+  const tagged = v4.concat(v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34).map((r) => {
     let cats = [].concat(r[5]);
     if (/^Daycare|^Talking to parents$|^ECEC terms$|^Child development$|^Planning & documentation$|^Support & inclusion$|^Words learnt during internship$/.test(cats[0]) && cats[0] !== 'Daycare') cats.push('Daycare');
     if (r[2] === 'verb' && !/^Spoken Finnish$|^Slang$/.test(cats[0])) cats.push('Verbs');
@@ -3178,7 +3196,7 @@
   const L = root.VocabLevels || (typeof require === 'function' ? require('./levels.js') : null);
   const now = Date.now();
   // The version each tagged word was added in (v4 onwards).
-  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33].flatMap((list, n) => list.map(() => n + 4));
+  const since = [v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v33, v34].flatMap((list, n) => list.map(() => n + 4));
   const rows = raw.map((r) => r.concat(1)).concat(v2.map((r) => r.concat(2)), v3.map((r) => r.concat(3)), tagged.map((r, i) => r.concat(since[i])));
   const words = rows.map((r, i) => ({
     id: 'w-starter-' + i,
@@ -3187,7 +3205,7 @@
     partOfSpeech: r[2],
     definition: r[3],
     examples: r[4].map(([fi, en]) => ({ fi, en })),
-    categoryIds: Array.from(new Set([].concat(r[5], ALSO_IN[r[0]] || [], ALSO_IN_V11[r[0]] || [], ALSO_IN_V12[r[0]] || [], ALSO_IN_V13[r[0]] || [], ALSO_IN_V14[r[0]] || [], ALSO_IN_V15[r[0]] || [], ALSO_IN_V16[r[0]] || [], ALSO_IN_V17[r[0]] || [], ALSO_IN_V18[r[0]] || [], ALSO_IN_V19[r[0]] || [], ALSO_IN_V22[r[0]] || [], ALSO_IN_V23[r[0]] || [], ALSO_IN_V24[r[0]] || [], ALSO_IN_V25[r[0]] || [], ALSO_IN_V27[r[0]] || [], ALSO_IN_V28[r[0]] || [], ALSO_IN_V28B[r[0]] || [], ALSO_IN_V29[r[0]] || [], ALSO_IN_V30[r[0]] || [], ALSO_IN_V31[r[0]] || [], ALSO_IN_V32[r[0]] || []).map(id))),
+    categoryIds: Array.from(new Set([].concat(r[5], ALSO_IN[r[0]] || [], ALSO_IN_V11[r[0]] || [], ALSO_IN_V12[r[0]] || [], ALSO_IN_V13[r[0]] || [], ALSO_IN_V14[r[0]] || [], ALSO_IN_V15[r[0]] || [], ALSO_IN_V16[r[0]] || [], ALSO_IN_V17[r[0]] || [], ALSO_IN_V18[r[0]] || [], ALSO_IN_V19[r[0]] || [], ALSO_IN_V22[r[0]] || [], ALSO_IN_V23[r[0]] || [], ALSO_IN_V24[r[0]] || [], ALSO_IN_V25[r[0]] || [], ALSO_IN_V27[r[0]] || [], ALSO_IN_V28[r[0]] || [], ALSO_IN_V28B[r[0]] || [], ALSO_IN_V29[r[0]] || [], ALSO_IN_V30[r[0]] || [], ALSO_IN_V31[r[0]] || [], ALSO_IN_V32[r[0]] || [], ALSO_IN_V34[r[0]] || []).map(id))),
     level: L ? L.levelFor(r[0], [].concat(r[5])[0]) : '',
     notes: '',
     stats: { correct: 0, wrong: 0 },
@@ -3212,7 +3230,7 @@
    * Each entry has the FIXES number it was added in (v), so a saved word only gets the newer ones.
    * Bump FIXES when adding entries.
    */
-  const FIXES = 27;
+  const FIXES = 28;
   const fixes = [
     { finnish: 'eilen', definition: 'toissa päivänä = the day before yesterday.' },
     { finnish: 'aamupäivä', english: 'morning (before noon)', definition: 'aamupäivällä = in the late morning.',
@@ -3268,6 +3286,7 @@
     ...Object.entries(ALSO_IN_V30).map(([finnish, cats]) => ({ v: 25, finnish, addCategories: cats.map(id) })),
     ...Object.entries(ALSO_IN_V31).map(([finnish, cats]) => ({ v: 26, finnish, addCategories: cats.map(id) })),
     ...Object.entries(ALSO_IN_V32).map(([finnish, cats]) => ({ v: 27, finnish, addCategories: cats.map(id) })),
+    ...Object.entries(ALSO_IN_V34).map(([finnish, cats]) => ({ v: 28, finnish, addCategories: cats.map(id) })),
     { v: 19, finnish: 'mahtaa', english: 'I wonder; can, may', definition: 'Type 1 · mahtaa · mahtoi (past). Mahtaako hän tulla? = I wonder if they\'re coming.' },
   ].map((f) => Object.assign({ v: 1 }, f));
 
