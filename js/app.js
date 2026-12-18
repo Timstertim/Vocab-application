@@ -626,7 +626,7 @@
       '<a class="rp-banner" href="#/plurals"><span class="rp-icon">👥</span><span><strong>Plural forms</strong>' +
       '<span class="muted small">Every plural form: kaupat, kauppoja, kauppojen, kaupoissa, kauppoihin, kauppoina…</span></span>' +
       '<span class="btn primary small">Start</span></a>' +
-      '<a class="rp-banner" href="#/grammar"><span class="rp-icon">📘</span><span><strong>Grammar lessons</strong>' +
+      '<a class="rp-banner" href="#/grammar"><span class="rp-icon">📘</span><span><strong>Kielioppi (grammar) lessons</strong>' +
       '<span class="muted small">Learn a grammar point, then practise it: verb types, the past tense…</span></span>' +
       '<span class="btn primary small">Open</span></a>' +
       '<h2 class="section-title">Quick play</h2>' +

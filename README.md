@@ -78,12 +78,14 @@ with Quizlet-style mini games.
   Generated from a table in `js/plurals.js`. **✍️ Fill the gap**: 72 sentences where the form isn't
   named: work out which plural form fits (*Lapset leikkivät ___ (puisto)* → *puistoissa*). Spelling counts: no typos
   are forgiven here, in Plural forms or in KPT.
-- **📘 Grammar**: a tab of short lessons to read (tables, examples with 🔊), each with its own practice:
+- **📘 Kielioppi** (grammar): a tab of short lessons to read (tables, examples with 🔊), each with its own practice:
   **Verb types** (which type is it? and the present tense) and **the past tense, imperfekti** (puhuin, söin,
   halusin, t → s, and the negative en puhunut / emme puhuneet), **perfekti and pluskvamperfekti**
   (olen käynyt, olin käynyt, and which tense to use), **transitive and intransitive verbs** (avata / aueta),
   **adverbs** (-sti, hyvin, nopeammin, parhaiten), the **plural partitive** and **plural genitive**, **comparatives and
-  superlatives** in every case, and **argumentative writing** phrases (mielestäni, toisaalta, yhteenvetona…). A wrong answer also shows the verb's type: how to
+  superlatives** in every case, **comparing adverbs** (paremmin, eniten, mieluummin), **numbers in all forms**
+  (kolmen, kahdeksalta, toisessa kerroksessa, ysillä, sain kympin), **the passive** (puhutaan, mentiin, ei syöty),
+  **sentence types** (omistuslause, paikkalause, nesessiivilause, nollapersoona…) and **argumentative writing** phrases (mielestäni, toisaalta, yhteenvetona…). A wrong answer also shows the verb's type: how to
   spot it and how that type works in the tense you're practising.
 - **Mix, Choose or Type**: in Number practice, Which case?, KPT and Plural forms each question is either chosen from
   options or written, at random (Mix, the default). You can also pick Choose only or Type only.

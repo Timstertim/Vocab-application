@@ -1,5 +1,5 @@
 /*
- * The Grammar section: a list of lessons, each lesson to read, then its practice drills.
+ * The Kielioppi (grammar) section: a list of lessons, each lesson to read, then its practice drills.
  */
 (function (root) {
   'use strict';
@@ -10,7 +10,7 @@
 
   function renderList(view) {
     view.innerHTML = '<section class="page">' +
-      '<div class="page-head"><h1>Grammar</h1></div>' +
+      '<div class="page-head"><h1>Kielioppi</h1></div>' +
       '<p class="muted">Short lessons: read the explanation, then practise straight away. More lessons will be added as you go.</p>' +
       '<div class="gr-list">' + G().LESSONS.map((l, n) => {
         const done = Object.keys(l.drills).map((d) => root.DrillEngine.best('grBest', d)).filter((b) => b != null);
@@ -33,7 +33,7 @@
     const m = root.DrillEngine.mode('grAnswer');
     const drills = Object.entries(l.drills).concat([[l.id, G().SETS[l.id]]]);
     view.innerHTML = '<section class="page narrow gr-lesson">' +
-      '<a class="back" href="#/grammar">← Grammar</a>' +
+      '<a class="back" href="#/grammar">← Kielioppi</a>' +
       '<div class="page-head"><h1>' + l.icon + ' ' + esc(l.title) + '</h1></div>' +
       '<p class="muted">' + esc(l.blurb) + ' <span class="lvl">' + esc(l.level) + '</span></p>' +
       '<a class="btn ghost small" href="#gr-practice" data-act="jump">Skip to the practice ↓</a>' +
